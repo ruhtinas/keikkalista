@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:29:30+03:00",
+ "updated": "2026-12-12T22:19:01+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -10,7 +10,7 @@
   "savoy": {
    "name": "Savoy-teatteri",
    "url": "https://www.savoyteatteri.fi/fi/tapahtumat/tapahtumahaku",
-   "count": 68,
+   "count": 67,
    "status": "ok"
   },
   "kuudeslinja": {
@@ -34,7 +34,7 @@
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 86,
+   "count": 84,
    "status": "ok"
   },
   "semifinal": {
@@ -94,13 +94,13 @@
   "tiivistamo": {
    "name": "Tiivistämö",
    "url": "https://tiivistamo.fi/tapahtumat/",
-   "count": 17,
+   "count": 16,
    "status": "ok"
   },
   "musiikkitalo": {
    "name": "Musiikkitalo",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat",
-   "count": 43,
+   "count": 39,
    "status": "ok"
   },
   "vernissa": {
@@ -111,14 +111,6 @@
   }
  },
  "events": [
-  {
-   "venue": "semifinal",
-   "title": "3.12. 10",
-   "date": "2026-12-10",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2026-12-10/10/123027/",
-   "ticket_url": null
-  },
   {
    "venue": "semifinal",
    "title": "4.12. 9",
@@ -134,22 +126,6 @@
    "time": "21:00",
    "url": "https://www.tiketti.fi/ville1000000-r1-kuudes-linja-helsinki-lippuja/121416",
    "ticket_url": "https://www.tiketti.fi/ville1000000-r1-kuudes-linja-helsinki-lippuja/121416"
-  },
-  {
-   "venue": "tiivistamo",
-   "title": "Alma Alanko + support (TBA) S/K18",
-   "date": "2026-12-11",
-   "time": "16:00",
-   "url": "https://tapahtumat.hel.fi/event/helsinki:agqvhbvpoq",
-   "ticket_url": null
-  },
-  {
-   "venue": "lepakkomies",
-   "title": "Destination Hardcore: Derailment",
-   "date": "2026-12-11",
-   "time": "00:00",
-   "url": "https://www.lepis.fi/tapahtumat/destination-hardcore-derailment/",
-   "ticket_url": null
   },
   {
    "venue": "aaniwalli",
@@ -168,46 +144,6 @@
    "ticket_url": null
   },
   {
-   "venue": "vernissa",
-   "title": "Helsinki-Vantaa",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "url": "https://www.stadissa.fi/tapahtumat/117208/helsinki-vantaa",
-   "ticket_url": null
-  },
-  {
-   "venue": "savoy",
-   "title": "JouluSpektaakkeli: enemmän kuin pikkujoulut",
-   "date": "2026-12-11",
-   "time": "18:00",
-   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/8D6689C9CEDED607D207B7051A717936/JouluSpektaakkeli_enemman_kuin_pikkujoulut",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "K30 Club: 80s Party",
-   "date": "2026-12-11",
-   "time": "22:30",
-   "url": "https://www.rocks.fi/tapahtumat/k30-club-80s-party/",
-   "ticket_url": null
-  },
-  {
-   "venue": "barloose",
-   "title": "Kill With Cover plays Manowar & BoneButton plays Iron Maiden",
-   "date": "2026-12-11",
-   "time": "20:30",
-   "url": "https://barloose.com/live/kill-with-cover-plays-manowar-bonebutton-plays-iron-maiden/",
-   "ticket_url": null
-  },
-  {
-   "venue": "tavastia",
-   "title": "Käärijä",
-   "date": "2026-12-11",
-   "time": "20:30",
-   "url": "https://tavastiaklubi.fi/events/2026-12-11/kaarija/118317/",
-   "ticket_url": null
-  },
-  {
    "venue": "aaniwalli",
    "title": "Mental Cruelty (DE) + special guests: Ov Sulfur, Extermination Dismemberment, Arcranius",
    "date": "2026-12-11",
@@ -222,22 +158,6 @@
    "time": "23:30",
    "url": "https://barloose.com/live/midnight-city-club-w-dj-john-curtain/",
    "ticket_url": null
-  },
-  {
-   "venue": "lepakkomies",
-   "title": "Piritori Debauchery: Hoc est Bellum + Aamutähti + Hautaveri + Earthly Form",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "url": "https://www.lepis.fi/tapahtumat/piritori-debauchery-hoc-est-bellum-aamutahti-hautaveri-earthly-form/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "St. Aurora – 6th Birthday Bash, Lust For Lily",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "url": "https://www.rocks.fi/tapahtumat/st-aurora-6th-birthday-bash-lust-for-lily/",
-   "ticket_url": "https://www.tiketti.fi/tapahtuma/121809"
   },
   {
    "venue": "olarinpanimo",
@@ -296,27 +216,11 @@
    "ticket_url": "https://www.tiketti.fi/kreisi-disko-on-the-rocks-helsinki-lippuja/122325"
   },
   {
-   "venue": "musiikkitalo",
-   "title": "Kreeta-Julia Heikkilän viululuokan konsertti",
-   "date": "2026-12-12",
-   "time": "15:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/kreeta-julia-heikkilan-viululuokan-konsertti-12-12-2026-2",
-   "ticket_url": null
-  },
-  {
    "venue": "tavastia",
    "title": "Käärijä",
    "date": "2026-12-12",
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija/118316/",
-   "ticket_url": null
-  },
-  {
-   "venue": "tavastia",
-   "title": "Käärijä - Ikärajaton",
-   "date": "2026-12-12",
-   "time": "20:30",
-   "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija-ikarajaton/120728/",
    "ticket_url": null
   },
   {
@@ -328,27 +232,11 @@
    "ticket_url": null
   },
   {
-   "venue": "musiikkitalo",
-   "title": "Minimalistic music for percussion, Steve Reich 90!",
-   "date": "2026-12-12",
-   "time": "12:30",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/minimalistic-music-for-percussion-steve-reich-90-12-12-2026",
-   "ticket_url": null
-  },
-  {
    "venue": "savoy",
    "title": "PERUTTU: Duke Robillard & Band (USA) – KONSERTTI ON PERUTTU!",
    "date": "2026-12-12",
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/992DB2600727E0DEE674AA66BD9D3F82/PERUTTU_Duke_Robillard_Band_USA_",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Päivyt Mellerin viululuokan konsertti",
-   "date": "2026-12-12",
-   "time": "15:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/paivyt-mellerin-viululuokan-konsertti-12-12-2026",
    "ticket_url": null
   },
   {
@@ -358,14 +246,6 @@
    "time": "19:00",
    "url": "https://www.rocks.fi/tapahtumat/the-ocean-ger-psychonaut-bel-pothamus-bel/",
    "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "VVO: Yona – Sininen joulu",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/vvo-yona-sininen-joulu-12-12-2026",
-   "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/15835/22264/"
   },
   {
    "venue": "barloose",
@@ -405,6 +285,14 @@
    "date": "2026-12-13",
    "time": "13:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/91B02DB2F258F46C30367D38CD35B9BB/Club_For_Five_Jouluna_2026",
+   "ticket_url": null
+  },
+  {
+   "venue": "vernissa",
+   "title": "Helsinki-Vantaa",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://www.stadissa.fi/tapahtumat/117208/helsinki-vantaa",
    "ticket_url": null
   },
   {
@@ -524,7 +412,7 @@
    "title": "Hanna Juutilaisen ja Petri Alangon huiluluokkien konsertti",
    "date": "2026-12-15",
    "time": "19:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/hanna-juutilaisen-ja-petri-alangon-huiluluokkien-konsertti-15-12-2026-2",
+   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/hanna-juutilaisen-ja-petri-alangon-huiluluokkien-konsertti-15-12-2026",
    "ticket_url": null
   },
   {
@@ -968,6 +856,14 @@
    "ticket_url": null
   },
   {
+   "venue": "semifinal",
+   "title": "12.12. 1",
+   "date": "2026-12-19",
+   "time": null,
+   "url": "https://tavastiaklubi.fi/events/2026-12-19/1/123085/",
+   "ticket_url": null
+  },
+  {
    "venue": "olarinpanimo",
    "title": "19.12. – DEATH DOOM NIGHT: Scumripper, Kahtia, Mutant & Hekatoxen",
    "date": "2026-12-19",
@@ -1264,6 +1160,14 @@
    "ticket_url": null
   },
   {
+   "venue": "barloose",
+   "title": "Paisley Bloom, Lutzeier, The Evergreen",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "url": "https://barloose.com/live/paisley-bloom-lutzeier-the-evergreen/",
+   "ticket_url": null
+  },
+  {
    "venue": "kuudeslinja",
    "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE ITâS Y2K UUSIVUOSI!",
    "date": "2026-12-31",
@@ -1384,6 +1288,14 @@
    "ticket_url": "https://www.ticketmaster.fi/event/hifk-tappara-lippuja/188181527"
   },
   {
+   "venue": "ontherocks",
+   "title": "Jonne (levyjulkkarit), Shaman, The Paisleys",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/jonne-levyjulkkarit-shaman-the-paisleys/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121374"
+  },
+  {
    "venue": "semifinal",
    "title": "Kaikkeus, Vaasa Palaa",
    "date": "2027-01-02",
@@ -1430,6 +1342,14 @@
    "time": "19:00",
    "url": "https://glivelab.fi/events/raoul-bjorkenheim-paal-nilssen-love-6aa9022db7a25a2b008f3271/",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Rocks Goes Rap vol. 3: Jesse Jason, Henri Noire, Rottweiler, Nuori Tuomas, DJ Helinä",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/rocks-goes-rap-vol-3-jesse-jason-henri-noire-rottweiler-nuori-tuomas-dj-helina/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123011"
   },
   {
    "venue": "tavastia",
@@ -1512,6 +1432,14 @@
    "ticket_url": "https://www.tiketti.fi/bad-apples-plays-guns-n-roses-museo-plays-muse-kuudes-linja-lippuja/121701"
   },
   {
+   "venue": "lepakkomies",
+   "title": "BISA + Irrational Cause + Admire the Grim",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/bisa-irrational-cause-admire-the-grim/",
+   "ticket_url": "https://www.tiketti.fi/bisa-irrational-cause-admire-the-grim-lepakkomies-helsinki-lippuja/118712"
+  },
+  {
    "venue": "tiivistamo",
    "title": "Helsinki Fingerboard Open (S)",
    "date": "2027-01-09",
@@ -1589,6 +1517,14 @@
    "date": "2027-01-14",
    "time": "19:00",
    "url": "https://glivelab.fi/events/jukka-perko-jay-kortehisto-foxtet-6aa902a8b7a25a2b008f38fb/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Tynnyri (Levyjulkkarit) + Angry Adults + Primitive Future",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/tynnyri-levyjulkkarit-angry-adults-primitive-future/",
    "ticket_url": null
   },
   {
