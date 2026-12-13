@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:19:01+03:00",
+ "updated": "2026-12-13T21:52:02+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -10,37 +10,37 @@
   "savoy": {
    "name": "Savoy-teatteri",
    "url": "https://www.savoyteatteri.fi/fi/tapahtumat/tapahtumahaku",
-   "count": 67,
+   "count": 66,
    "status": "ok"
   },
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 24,
+   "count": 22,
    "status": "ok"
   },
   "aaniwalli": {
    "name": "Ääniwalli",
    "url": "https://www.aaniwalli.fi/",
-   "count": 32,
+   "count": 30,
    "status": "ok"
   },
   "glivelab": {
    "name": "G Livelab Helsinki",
    "url": "https://glivelab.fi/",
-   "count": 48,
+   "count": 47,
    "status": "ok"
   },
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 84,
+   "count": 83,
    "status": "ok"
   },
   "semifinal": {
    "name": "Semifinal",
    "url": "https://tavastiaklubi.fi/semifinal",
-   "count": 32,
+   "count": 31,
    "status": "ok"
   },
   "korjaamo": {
@@ -82,7 +82,7 @@
   "olarinpanimo": {
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
-   "count": 9,
+   "count": 8,
    "status": "ok"
   },
   "allas": {
@@ -100,73 +100,17 @@
   "musiikkitalo": {
    "name": "Musiikkitalo",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat",
-   "count": 39,
+   "count": 36,
    "status": "ok"
   },
   "vernissa": {
    "name": "Vernissa (Tikkurila)",
    "url": "https://www.stadissa.fi/paikat/394/kulttuuritehdas-vernissa",
-   "count": 1,
+   "count": 0,
    "status": "ok"
   }
  },
  "events": [
-  {
-   "venue": "semifinal",
-   "title": "4.12. 9",
-   "date": "2026-12-11",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2026-12-11/9/123077/",
-   "ticket_url": null
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "ALKUILLAN KONSERTTI: VILLE1000000 + R1",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "url": "https://www.tiketti.fi/ville1000000-r1-kuudes-linja-helsinki-lippuja/121416",
-   "ticket_url": "https://www.tiketti.fi/ville1000000-r1-kuudes-linja-helsinki-lippuja/121416"
-  },
-  {
-   "venue": "aaniwalli",
-   "title": "FURY: SAMUEL MORIERO (IT) , SKRYPTION (AR)",
-   "date": "2026-12-11",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-11-fury_samuel_moriero_it_skryption_ar",
-   "ticket_url": "https://www.tiketti.fi/club-fury-samuel-moriero-skryption-aaniwalli-helsinki-lippuja/121300"
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "GEMZ â THE ULTIMATE CHRISTMAS POP PARTY",
-   "date": "2026-12-11",
-   "time": "23:45",
-   "url": "https://kuudeslinja.com/",
-   "ticket_url": null
-  },
-  {
-   "venue": "aaniwalli",
-   "title": "Mental Cruelty (DE) + special guests: Ov Sulfur, Extermination Dismemberment, Arcranius",
-   "date": "2026-12-11",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-11-mental_cruelty_de__special_guests_ov_sulfur_extermination_dismemberment_arcranius",
-   "ticket_url": "https://www.ticketmaster.fi/event/mental-cruelty-lippuja/585297311"
-  },
-  {
-   "venue": "barloose",
-   "title": "Midnight City Club w/ DJ John Curtain",
-   "date": "2026-12-11",
-   "time": "23:30",
-   "url": "https://barloose.com/live/midnight-city-club-w-dj-john-curtain/",
-   "ticket_url": null
-  },
-  {
-   "venue": "olarinpanimo",
-   "title": "Video Premiere Suvilahti D.I.Y.",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "url": "https://olarinpanimo.fi/tapahtuma/video-premiere-suvilahti-d-i-y/",
-   "ticket_url": null
-  },
   {
    "venue": "semifinal",
    "title": "5.12. 8",
@@ -192,70 +136,6 @@
    "ticket_url": null
   },
   {
-   "venue": "glivelab",
-   "title": "Emma Salokoski & Ilmiliekki Quartet: Joulu, joulu, jul",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "url": "https://glivelab.fi/events/emma-salokoski-ilmiliekki-quartet-joulu-joulu-jul-6995747ab4588faa143b00e9/",
-   "ticket_url": null
-  },
-  {
-   "venue": "lepakkomies",
-   "title": "FI/LV METAL MADNESS: Iron Wings (LV) + Barrel + Ratbreed",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "url": "https://www.lepis.fi/tapahtumat/fi-lv-metal-madness-iron-wings-lv-barrel-ratbreed/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "KREISI DISKO! DJs Mikke The Flamer & John Curtain",
-   "date": "2026-12-12",
-   "time": "23:30",
-   "url": "https://www.rocks.fi/tapahtumat/kreisi-disko-djs-mikke-the-flamer-john-curtain/",
-   "ticket_url": "https://www.tiketti.fi/kreisi-disko-on-the-rocks-helsinki-lippuja/122325"
-  },
-  {
-   "venue": "tavastia",
-   "title": "Käärijä",
-   "date": "2026-12-12",
-   "time": "20:30",
-   "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija/118316/",
-   "ticket_url": null
-  },
-  {
-   "venue": "barloose",
-   "title": "Loosen Jytädisko: DJ Anttipiootti",
-   "date": "2026-12-12",
-   "time": "23:30",
-   "url": "https://barloose.com/live/loosen-jytadisko-dj-anttipiootti-2/",
-   "ticket_url": null
-  },
-  {
-   "venue": "savoy",
-   "title": "PERUTTU: Duke Robillard & Band (USA) – KONSERTTI ON PERUTTU!",
-   "date": "2026-12-12",
-   "time": "17:00",
-   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/992DB2600727E0DEE674AA66BD9D3F82/PERUTTU_Duke_Robillard_Band_USA_",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "The Ocean (GER), Psychonaut (BEL), Pothamus (BEL)",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "url": "https://www.rocks.fi/tapahtumat/the-ocean-ger-psychonaut-bel-pothamus-bel/",
-   "ticket_url": null
-  },
-  {
-   "venue": "barloose",
-   "title": "Vainoa 10v. w/ Surut, Vvorse, Svarta Havet",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "url": "https://barloose.com/live/vainoa-10v-w-surut-vvorse-svarta-havet/",
-   "ticket_url": null
-  },
-  {
    "venue": "aaniwalli",
    "title": "We Jazz: Kahil El'Zabar & Isaiah Collier, Oiro Pena, We Jazz DJs & friends",
    "date": "2026-12-12",
@@ -272,14 +152,6 @@
    "ticket_url": null
   },
   {
-   "venue": "musiikkitalo",
-   "title": "Anne Sofie von Otter & Pekka Kuusisto: JOULU",
-   "date": "2026-12-13",
-   "time": "18:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/anne-sofie-von-otter-pekka-kuusisto-joulu-13-12-2026",
-   "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/16071/23083/"
-  },
-  {
    "venue": "savoy",
    "title": "Club For Five: Jouluna 2026",
    "date": "2026-12-13",
@@ -288,35 +160,11 @@
    "ticket_url": null
   },
   {
-   "venue": "vernissa",
-   "title": "Helsinki-Vantaa",
-   "date": "2026-12-13",
-   "time": "15:00",
-   "url": "https://www.stadissa.fi/tapahtumat/117208/helsinki-vantaa",
-   "ticket_url": null
-  },
-  {
    "venue": "ontherocks",
    "title": "Nubiyan Twist (UK)",
    "date": "2026-12-13",
    "time": "19:00",
    "url": "https://www.rocks.fi/tapahtumat/nubiyan-twist-uk/",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "RSO:n Sunnuntaisoitto: Musikalisches Opfer",
-   "date": "2026-12-13",
-   "time": "15:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/rson-sunnuntaisoitto-musikalisches-opfer-13-12-2026",
-   "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/15965/22706/"
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Sibis Jazz Youngsters: Swinging Christmas",
-   "date": "2026-12-13",
-   "time": "17:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/sibis-jazz-youngsters-swinging-christmas-13-12-2026",
    "ticket_url": null
   },
   {
@@ -1027,7 +875,7 @@
    "venue": "semifinal",
    "title": "ANI - Akustinen Ilta",
    "date": "2026-12-22",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-22/ani-akustinen-ilta/122634/",
    "ticket_url": null
   },
@@ -1075,7 +923,7 @@
    "venue": "semifinal",
    "title": "Kosto (EP-julkkarit), Arseeni",
    "date": "2026-12-26",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-26/kosto-ep-julkkarit-arseeni/121117/",
    "ticket_url": null
   },
@@ -1155,7 +1003,7 @@
    "venue": "semifinal",
    "title": "Hauta Wizard, E. Sydänpuu & Veren Vangit",
    "date": "2026-12-30",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-30/hauta-wizard-e-sydanpuu-veren-vangit/122680/",
    "ticket_url": null
   },
@@ -1232,6 +1080,14 @@
    "ticket_url": null
   },
   {
+   "venue": "barloose",
+   "title": "UV-AATON BILEET w/ DJ Anaheim",
+   "date": "2026-12-31",
+   "time": "23:45",
+   "url": "https://barloose.com/live/uv-aaton-bileet-w-dj-rando-calcutta/",
+   "ticket_url": null
+  },
+  {
    "venue": "musiikkitalo",
    "title": "Vuodenvaihteen aulatanssit",
    "date": "2026-12-31",
@@ -1272,6 +1128,14 @@
    "ticket_url": "https://www.tiketti.fi/tapahtuma/122796"
   },
   {
+   "venue": "barloose",
+   "title": "New Year, Same Rock: Stråle, Domination Black, Rylos",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "url": "https://barloose.com/live/new-year-same-rock-strale-domination-black-rylos/",
+   "ticket_url": null
+  },
+  {
    "venue": "lepakkomies",
    "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
    "date": "2027-01-02",
@@ -1299,7 +1163,7 @@
    "venue": "semifinal",
    "title": "Kaikkeus, Vaasa Palaa",
    "date": "2027-01-02",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-02/kaikkeus-vaasa-palaa/121615/",
    "ticket_url": null
   },
@@ -1309,6 +1173,14 @@
    "date": "2027-01-02",
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-02/red-eleven-plays-faith-no-more-feat-ville-tuomi/121820/",
+   "ticket_url": null
+  },
+  {
+   "venue": "barloose",
+   "title": "See You In Hell: Flame, Mourniaty, Nocturnal Exorcism",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "url": "https://barloose.com/live/see-you-in-hell-flame-mourniaty-nocturnal-exorcism/",
    "ticket_url": null
   },
   {
@@ -1331,7 +1203,7 @@
    "venue": "semifinal",
    "title": "Muddy Moonshine, Northeast Gale, Psykentucky",
    "date": "2027-01-07",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-07/muddy-moonshine-northeast-gale-psykentucky/121730/",
    "ticket_url": null
   },
@@ -1376,10 +1248,26 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Berlin Project III – David Bowie 80th Anniversary Tribute Show",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/berlin-project-iii-david-bowie-80th-anniversary-tribute-show/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121375"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Bowie Nights!",
+   "date": "2027-01-08",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/bowie-nights/",
+   "ticket_url": null
+  },
+  {
    "venue": "semifinal",
    "title": "Einvigi, The Mist from the Mountains, Venenum Dei + DJ Melkor",
    "date": "2027-01-08",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-08/einvigi-the-mist-from-the-mountains-venunum-dei/120784/",
    "ticket_url": null
   },
@@ -1467,7 +1355,7 @@
    "venue": "semifinal",
    "title": "Satu Lii, Hanhani",
    "date": "2027-01-09",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-09/satu-lii-hanhani/122681/",
    "ticket_url": null
   },
@@ -1558,6 +1446,14 @@
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-01-22-point_break_presents_1926",
    "ticket_url": "https://biletti.fi/e/point-break-presents-1926-helsinki"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Pois alta!: Kolaus + Jumalvauhti + Gag Reflex",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/pois-alta-kolaus-jumalvauhti-gag-reflex/",
+   "ticket_url": null
   },
   {
    "venue": "tavastia",
@@ -2067,7 +1963,7 @@
    "venue": "semifinal",
    "title": "Aukusti Koivisto",
    "date": "2027-02-12",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2027-02-12/aukusti-koivisto/121417/",
    "ticket_url": null
   },
@@ -2987,7 +2883,7 @@
    "venue": "semifinal",
    "title": "Tramhaus (NL)",
    "date": "2027-04-20",
-   "time": "21:00",
+   "time": "19:00",
    "url": "https://tavastiaklubi.fi/events/2027-04-20/tramhaus-nl/119101/",
    "ticket_url": null
   },
