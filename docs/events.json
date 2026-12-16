@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:27:35+03:00",
+ "updated": "2026-12-16T03:03:02+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -10,13 +10,13 @@
   "savoy": {
    "name": "Savoy-teatteri",
    "url": "https://www.savoyteatteri.fi/fi/tapahtumat/tapahtumahaku",
-   "count": 66,
+   "count": 65,
    "status": "ok"
   },
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 20,
+   "count": 21,
    "status": "ok"
   },
   "aaniwalli": {
@@ -28,19 +28,19 @@
   "glivelab": {
    "name": "G Livelab Helsinki",
    "url": "https://glivelab.fi/",
-   "count": 47,
+   "count": 48,
    "status": "ok"
   },
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 85,
+   "count": 87,
    "status": "ok"
   },
   "semifinal": {
    "name": "Semifinal",
    "url": "https://tavastiaklubi.fi/semifinal",
-   "count": 31,
+   "count": 30,
    "status": "ok"
   },
   "korjaamo": {
@@ -52,13 +52,13 @@
   "lepakkomies": {
    "name": "Lepakkomies",
    "url": "https://www.lepis.fi/tapahtumat/",
-   "count": 0,
+   "count": 18,
    "status": "ok"
   },
   "ontherocks": {
    "name": "On The Rocks",
    "url": "https://www.rocks.fi/tapahtumat/",
-   "count": 0,
+   "count": 18,
    "status": "ok"
   },
   "veikkausarena": {
@@ -70,7 +70,7 @@
   "jaahalli": {
    "name": "Helsingin Jäähalli",
    "url": "https://helsinginjaahalli.fi/tapahtumat",
-   "count": 17,
+   "count": 19,
    "status": "ok"
   },
   "barloose": {
@@ -100,7 +100,7 @@
   "musiikkitalo": {
    "name": "Musiikkitalo",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat",
-   "count": 32,
+   "count": 27,
    "status": "ok"
   },
   "vernissa": {
@@ -113,30 +113,6 @@
  "events": [
   {
    "venue": "semifinal",
-   "title": "6.12. 7",
-   "date": "2026-12-13",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2026-12-13/7/123079/",
-   "ticket_url": null
-  },
-  {
-   "venue": "semifinal",
-   "title": "7.12. 6",
-   "date": "2026-12-14",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2026-12-14/6/123080/",
-   "ticket_url": null
-  },
-  {
-   "venue": "savoy",
-   "title": "Club For Five: Jouluna 2026",
-   "date": "2026-12-14",
-   "time": "17:00",
-   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/863CD9752110360C7D2C7D2D50BA3847/Club_For_Five_Jouluna_2026",
-   "ticket_url": null
-  },
-  {
-   "venue": "semifinal",
    "title": "8.12. 5",
    "date": "2026-12-15",
    "time": null,
@@ -144,51 +120,11 @@
    "ticket_url": null
   },
   {
-   "venue": "savoy",
-   "title": "Club For Five: Jouluna 2026",
+   "venue": "lepakkomies",
+   "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
    "date": "2026-12-15",
-   "time": "17:00",
-   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/F3ED12715AEA1FDEF937A9928F6B423B/Club_For_Five_Jouluna_2026",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Erkki Lahesmaan selloluokan konsertti",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/erkki-lahesmaan-selloluokan-konsertti-15-12-2026-2",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Hanna Juutilaisen ja Petri Alangon huiluluokkien konsertti",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/hanna-juutilaisen-ja-petri-alangon-huiluluokkien-konsertti-15-12-2026",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Laura Vikmanin viululuokan konsertti",
-   "date": "2026-12-15",
-   "time": "16:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/laura-vikmanin-viululuokan-konsertti-15-12-2026-2",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "SibAbonesin joulukonsertti",
-   "date": "2026-12-15",
-   "time": "16:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/sibabonesin-joulukonsertti-15-12-2026",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Siban kahvikonsertti Musiikkitalossa: Folkmusik för fikastunden",
-   "date": "2026-12-15",
-   "time": "14:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/siban-kahvikonsertti-musiikkitalossa-folkmusik-for-fikastunden-15-12-2026-2",
+   "time": "18:00",
+   "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
    "ticket_url": null
   },
   {
@@ -197,6 +133,14 @@
    "date": "2026-12-16",
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2026-12-16/4/123082/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/alt-xmas-morimus-safety-jacket-uk-cave-moss/",
    "ticket_url": null
   },
   {
@@ -272,6 +216,14 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Plusminuszero, Delfoi Road",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/plusminuszero-delfoi-road/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121975"
+  },
+  {
    "venue": "musiikkitalo",
    "title": "RSO & Dima Slobodeniouk & Helena Juntunen",
    "date": "2026-12-16",
@@ -304,6 +256,14 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "Blue Bear Records, Stiletti & Xonoring – BLUE XMAS -PIKKUJOULUT",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/blue-bear-records-stiletti-xonoring-blue-xmas-pikkujoulut/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Dumari & Spuget & Blosarit",
    "date": "2026-12-17",
@@ -328,12 +288,28 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "Karaokeluola klubi pop-up",
+   "date": "2026-12-17",
+   "time": "23:30",
+   "url": "https://www.lepis.fi/tapahtumat/karaokeluola-klubi-pop-up/",
+   "ticket_url": null
+  },
+  {
    "venue": "musiikkitalo",
    "title": "Laulan laet lakeammat",
    "date": "2026-12-17",
    "time": "18:00",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/laulan-laet-lakeammat-17-12-2026",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Marko Haavisto & Poutahaukat",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/marko-haavisto-poutahaukat/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121813"
   },
   {
    "venue": "barloose",
@@ -388,7 +364,7 @@
    "title": "Ur­ku­ma­ti­nea, Peter Huang",
    "date": "2026-12-17",
    "time": "12:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/urkumatinea-peter-huang-17-12-2026-2",
+   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/urkumatinea-peter-huang-17-12-2026",
    "ticket_url": null
   },
   {
@@ -403,7 +379,7 @@
    "venue": "kuudeslinja",
    "title": "ALKUILLAN KONSERTTI: LUXURY TOYS (LEVYJULKKARIT) + JANN WILDE & THE NEON COMETS",
    "date": "2026-12-18",
-   "time": "19:00",
+   "time": "21:00",
    "url": "https://www.tiketti.fi/luxury-toys-levyjulkkarit-kuudes-linja-helsinki-lippuja/118661",
    "ticket_url": "https://www.tiketti.fi/luxury-toys-levyjulkkarit-kuudes-linja-helsinki-lippuja/118661"
   },
@@ -421,6 +397,22 @@
    "date": "2026-12-18",
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/97D15AB85C97C2DA8819EBE0A2FC26F2/Christmas_Comedy_-_Den_Stora_Humorkvallen",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Club Infektio",
+   "date": "2026-12-18",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/club-infektio/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Combichrist (USA): Old School Electro Set, Sirkuit Preiker",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/combichrist-usa-old-school-electro-set-sirkuit-preiker/",
    "ticket_url": null
   },
   {
@@ -473,10 +465,10 @@
   },
   {
    "venue": "musiikkitalo",
-   "title": "Maisterikonsertti: Kristine Tukre, kantele",
+   "title": "Maisterikonsertti: Kristine Tukre, kokle, kantele",
    "date": "2026-12-18",
    "time": "16:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/maisterikonsertti-kristine-tukre-kantele-18-12-2026",
+   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/maisterikonsertti-kristine-tukre-kokle-kantele-18-12-2026",
    "ticket_url": null
   },
   {
@@ -485,6 +477,22 @@
    "date": "2026-12-18",
    "time": "16:00",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/maisterikonsertti-rodrigo-freitas-kayratorvi-18-12-2026-2",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Neonya!! Party",
+   "date": "2026-12-18",
+   "time": "00:00",
+   "url": "https://www.lepis.fi/tapahtumat/neonya-party/",
+   "ticket_url": "https://www.tiketti.fi/neonya-party-lepakkomies-helsinki-lippuja/122553"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/pelko-pepita-vanni-akseli-hiltunen-kanssaloisaktivistit/",
    "ticket_url": null
   },
   {
@@ -547,7 +555,7 @@
    "venue": "kuudeslinja",
    "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE (JULKKARIT & KAHDEN SETIN ERIKOISKEIKKA)",
    "date": "2026-12-19",
-   "time": "19:00",
+   "time": "20:00",
    "url": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337",
    "ticket_url": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337"
   },
@@ -590,6 +598,22 @@
    "time": "23:30",
    "url": "https://www.facebook.com/events/2704996089915971/",
    "ticket_url": "https://www.facebook.com/events/2704996089915971/"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Lemonator, Ben’s Diapers",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/lemonator-bens-diapers/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/122079"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "L’Appel du Vide Presents: MNGLXMPLR + Der Bürokrat + Lola Kumtus + L’Appel du Vide DJ’s",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/lappel-du-vide-presents-mnglxmplr-der-burokrat-lola-kumtus-lappel-du-vide-djs/",
+   "ticket_url": null
   },
   {
    "venue": "musiikkitalo",
@@ -648,6 +672,14 @@
    "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/15836/22265/"
   },
   {
+   "venue": "ontherocks",
+   "title": "Öisin on kivempaa: DJ Mortti & DJ Villæriste",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "url": "https://www.rocks.fi/tapahtumat/oisin-on-kivempaa-dj-mortti-dj-villaeriste/",
+   "ticket_url": null
+  },
+  {
    "venue": "kuudeslinja",
    "title": "AFRO SUNDAY â DETTY DECEMBER SPECIAL",
    "date": "2026-12-20",
@@ -704,6 +736,14 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Aino & Hajonneet – Livee & Lovee",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/aino-hajonneet-livee-lovee/",
+   "ticket_url": "https://www.tiketti.fi/aino-hajonneet-on-the-rocks-helsinki-lippuja/121426"
+  },
+  {
    "venue": "aaniwalli",
    "title": "CNNCT Presents YOTTO+",
    "date": "2026-12-26",
@@ -725,6 +765,14 @@
    "date": "2026-12-26",
    "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-26/kosto-ep-julkkarit-arseeni/121117/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "LEPISKELMÄ – TAPSAN TANSSIT",
+   "date": "2026-12-26",
+   "time": "23:00",
+   "url": "https://www.lepis.fi/tapahtumat/lepiskelma-tapsan-tanssit/",
    "ticket_url": null
   },
   {
@@ -752,6 +800,14 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Tapsantanssit! Indie/Rock/Pop-klubi: DJs Antipiootti j & Taikaiiro",
+   "date": "2026-12-26",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/tapsantanssit-indie-rock-pop-klubi-djs-antipiootti-j-taikaiiro/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Tatskatyttöjen Tapsantanssit",
    "date": "2026-12-26",
@@ -760,11 +816,35 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "VITUN ISO ROTSI",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/vitun-iso-rotsi/",
+   "ticket_url": null
+  },
+  {
+   "venue": "kuudeslinja",
+   "title": "AFRO SUNDAY",
+   "date": "2026-12-27",
+   "time": null,
+   "url": "https://kuudeslinja.com/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Asa: Terveisiä kaaoksesta 20v",
    "date": "2026-12-29",
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2026-12-29/asa-terveisia-kaaoksesta-20v/121190/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
    "ticket_url": null
   },
   {
@@ -808,6 +888,14 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
+   "ticket_url": null
+  },
+  {
    "venue": "musiikkitalo",
    "title": "HeBo | Uudenvuoden juhlakonsertti",
    "date": "2026-12-31",
@@ -822,6 +910,22 @@
    "time": "20:30",
    "url": "https://barloose.com/live/lovers-left-alive-w-the-chiefs-the-switchblades/",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "New Year Super Banger Disco! DJ John Curtain & friends",
+   "date": "2026-12-31",
+   "time": "23:45",
+   "url": "https://www.rocks.fi/tapahtumat/new-year-super-banger-disco-dj-john-curtain-friends/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "New Year’s Eve with Shiraz Lane & special guest Kormus",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121098"
   },
   {
    "venue": "savoy",
@@ -848,11 +952,43 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Club Anvil – New Year’s Day Edition",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "url": "https://www.rocks.fi/tapahtumat/club-anvil-new-years-day-edition/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Hola Ghost (DK), Black Magic Six, Hauntees",
    "date": "2027-01-01",
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-01/hola-ghost-dk-black-magic-six-hauntees/121816/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Krypta, Hauta Wizard",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/krypta-hauta-wizard/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/122796"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
    "ticket_url": null
   },
   {
@@ -862,6 +998,14 @@
    "time": "16:00",
    "url": "https://helsinginjaahalli.fi/events/hifk-tappara-31-01-klo-1500",
    "ticket_url": "https://www.ticketmaster.fi/event/hifk-tappara-lippuja/188181527"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Jonne (levyjulkkarit), Shaman, The Paisleys",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/jonne-levyjulkkarit-shaman-the-paisleys/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121374"
   },
   {
    "venue": "semifinal",
@@ -912,6 +1056,14 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Rocks Goes Rap vol. 3: Jesse Jason, Henri Noire, Rottweiler, Nuori Tuomas, DJ Helinä",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/rocks-goes-rap-vol-3-jesse-jason-henri-noire-rottweiler-nuori-tuomas-dj-helina/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123011"
+  },
+  {
    "venue": "tavastia",
    "title": "Vörjeans",
    "date": "2027-01-07",
@@ -936,6 +1088,22 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Berlin Project III – David Bowie 80th Anniversary Tribute Show",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/berlin-project-iii-david-bowie-80th-anniversary-tribute-show/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121375"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Bowie Nights!",
+   "date": "2027-01-08",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/bowie-nights/",
+   "ticket_url": null
+  },
+  {
    "venue": "semifinal",
    "title": "Einvigi, The Mist from the Mountains, Venenum Dei + DJ Melkor",
    "date": "2027-01-08",
@@ -950,6 +1118,22 @@
    "time": "18:30",
    "url": "https://helsinginjaahalli.fi/events/hifk-assat-21-11-klo-1830",
    "ticket_url": "https://www.ticketmaster.fi/event/hifk-assat-lippuja/1295334178"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Pop After Dark: Uhrisavu + Snowed Out + Platronic",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/pop-after-dark-uhrisavu-snowed-out-platronic/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "STEREOVIZIJA",
+   "date": "2027-01-08",
+   "time": "00:00",
+   "url": "https://www.lepis.fi/tapahtumat/stereovizija/",
+   "ticket_url": null
   },
   {
    "venue": "olarinpanimo",
@@ -976,12 +1160,28 @@
    "ticket_url": "https://www.tiketti.fi/bad-apples-plays-guns-n-roses-museo-plays-muse-kuudes-linja-lippuja/121701"
   },
   {
+   "venue": "lepakkomies",
+   "title": "BISA + Irrational Cause + Admire the Grim",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/bisa-irrational-cause-admire-the-grim/",
+   "ticket_url": "https://www.tiketti.fi/bisa-irrational-cause-admire-the-grim-lepakkomies-helsinki-lippuja/118712"
+  },
+  {
    "venue": "tiivistamo",
    "title": "Helsinki Fingerboard Open (S)",
    "date": "2027-01-09",
    "time": "08:00",
    "url": "https://linktr.ee/polux.comm",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Kirkkovene, Kirkkovene & Eero Eksyksissä plays Tyrävyö, Aspesti",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/kirkkovene-kirkkovene-eero-eksyksissa-plays-tyravyo-aspesti/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121690"
   },
   {
    "venue": "aaniwalli",
@@ -1056,11 +1256,11 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "1.12. Kuudesta Kymmeneen",
-   "date": "2027-01-15",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
+   "venue": "lepakkomies",
+   "title": "Tynnyri (Levyjulkkarit) + Angry Adults + Primitive Future",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/tynnyri-levyjulkkarit-angry-adults-primitive-future/",
    "ticket_url": null
   },
   {
@@ -1070,6 +1270,14 @@
    "time": "19:00",
    "url": "https://www.tiketti.fi/tamara-luonto-joni-ekman-group-albert-kuudes-linja-helsinki-lippuja/122065",
    "ticket_url": "https://www.tiketti.fi/tamara-luonto-joni-ekman-group-albert-kuudes-linja-helsinki-lippuja/122065"
+  },
+  {
+   "venue": "semifinal",
+   "title": "Kuudesta Kymmeneen",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "url": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
+   "ticket_url": null
   },
   {
    "venue": "glivelab",
@@ -1086,6 +1294,14 @@
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-01-22-point_break_presents_1926",
    "ticket_url": "https://biletti.fi/e/point-break-presents-1926-helsinki"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Pois alta!: Kolaus + Jumalvauhti + Gag Reflex",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/pois-alta-kolaus-jumalvauhti-gag-reflex/",
+   "ticket_url": null
   },
   {
    "venue": "tavastia",
@@ -1326,6 +1542,22 @@
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-23/pikakassa-kovaa-rasvaa-st-hood/121699/",
    "ticket_url": null
+  },
+  {
+   "venue": "tavastia",
+   "title": "Leo Jokela 100v.",
+   "date": "2027-01-24",
+   "time": "20:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-24/leo-jokela-100v/122979/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Muusikoiden pikkujouluspesiaali feat. Törkypojat vol. 2 –) Tapahtuma siirtyy 26.1.2027",
+   "date": "2027-01-26",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/muusikoiden-pikkujouluspesiaali-feat-torkypojat-vol-2/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/122599"
   },
   {
    "venue": "semifinal",
@@ -1704,6 +1936,14 @@
    "ticket_url": null
   },
   {
+   "venue": "glivelab",
+   "title": "Misha",
+   "date": "2027-02-18",
+   "time": "19:00",
+   "url": "https://glivelab.fi/events/misha-6b213e93ba526362b80158f8/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Ruusut",
    "date": "2027-02-18",
@@ -1861,6 +2101,14 @@
    "date": "2027-02-26",
    "time": "20:00",
    "url": "https://glivelab.fi/events/silmien-takana-herra-ylppo-omaehtoisuus-6aa90482b7a25a2b008f62cc/",
+   "ticket_url": null
+  },
+  {
+   "venue": "semifinal",
+   "title": "15.12. MOMO (ikärajaton)",
+   "date": "2027-02-27",
+   "time": null,
+   "url": "https://tavastiaklubi.fi/events/2027-02-27/momo-ikarajaton/123470/",
    "ticket_url": null
   },
   {
@@ -2408,6 +2656,14 @@
    "ticket_url": null
   },
   {
+   "venue": "savoy",
+   "title": "Pepe Willberg & Marika Krook - Romanttinen ilta",
+   "date": "2027-04-04",
+   "time": "15:00",
+   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/6A2CACFF55161EAA6CE7F27BA3A97CD9/Pepe_Willberg_Marika_Krook_-_Romanttinen_ilta",
+   "ticket_url": null
+  },
+  {
    "venue": "glivelab",
    "title": "Charlie Hunter & Ella Feingold (US)",
    "date": "2027-04-07",
@@ -2672,6 +2928,14 @@
    "ticket_url": null
   },
   {
+   "venue": "tavastia",
+   "title": "EINI 50V JUHLAKEIKKA",
+   "date": "2027-05-01",
+   "time": "20:30",
+   "url": "https://tavastiaklubi.fi/events/2027-05-01/eini-50v-juhlakeikka/123509/",
+   "ticket_url": null
+  },
+  {
    "venue": "glivelab",
    "title": "Mark Hummel Blues All Stars (US)",
    "date": "2027-05-05",
@@ -2688,19 +2952,19 @@
    "ticket_url": null
   },
   {
-   "venue": "tavastia",
-   "title": "1.12. Thurston Moore Group (US/UK)",
-   "date": "2027-05-06",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-05-06/thurston-moore-group-usuk/122618/",
-   "ticket_url": null
-  },
-  {
    "venue": "glivelab",
    "title": "Poèm Franzén – Premiere (levynjulkkarit)",
    "date": "2027-05-06",
    "time": "19:00",
    "url": "https://glivelab.fi/events/poem-franzen-premiere-levynjulkkarit-6ad735117e6125ccf25f125a/",
+   "ticket_url": null
+  },
+  {
+   "venue": "tavastia",
+   "title": "Thurston Moore Group (US/UK)",
+   "date": "2027-05-06",
+   "time": "20:30",
+   "url": "https://tavastiaklubi.fi/events/2027-05-06/thurston-moore-group-usuk/122618/",
    "ticket_url": null
   },
   {
@@ -2750,6 +3014,14 @@
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-05-08-vesta",
    "ticket_url": "https://www.tiketti.fi/vesta-aaniwalli-helsinki-lippuja/122713"
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Gabriel Iglesias - 1976 Tour",
+   "date": "2027-05-09",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/gabriel-iglesias-1976-tour",
+   "ticket_url": "https://www.ticketmaster.fi/event/202011591"
   },
   {
    "venue": "savoy",
@@ -2904,6 +3176,14 @@
    "ticket_url": null
   },
   {
+   "venue": "jaahalli",
+   "title": "Jeff Dunham",
+   "date": "2027-06-18",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/jeff-dunham",
+   "ticket_url": "https://www.ticketmaster.fi/event/jeff-dunham-inappropriate-contact-lippuja/1333147329 "
+  },
+  {
    "venue": "tavastia",
    "title": "Maija Vilkkumaa - Pitkä Ihana Leikki 28 vuotta",
    "date": "2027-08-23",
@@ -2948,7 +3228,7 @@
    "title": "REAPER FEST 2027",
    "date": "2027-09-17",
    "time": "20:30",
-   "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119664/",
+   "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
    "ticket_url": null
   },
   {
