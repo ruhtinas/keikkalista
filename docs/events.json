@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:06:51+03:00",
+ "updated": "2026-12-17T13:47:46+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -22,19 +22,19 @@
   "aaniwalli": {
    "name": "Ääniwalli",
    "url": "https://www.aaniwalli.fi/",
-   "count": 29,
+   "count": 30,
    "status": "ok"
   },
   "glivelab": {
    "name": "G Livelab Helsinki",
    "url": "https://glivelab.fi/",
-   "count": 48,
+   "count": 47,
    "status": "ok"
   },
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 88,
+   "count": 87,
    "status": "ok"
   },
   "semifinal": {
@@ -82,7 +82,7 @@
   "olarinpanimo": {
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
-   "count": 8,
+   "count": 7,
    "status": "ok"
   },
   "allas": {
@@ -94,13 +94,13 @@
   "tiivistamo": {
    "name": "Tiivistämö",
    "url": "https://tiivistamo.fi/tapahtumat/",
-   "count": 19,
+   "count": 21,
    "status": "ok"
   },
   "musiikkitalo": {
    "name": "Musiikkitalo",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat",
-   "count": 25,
+   "count": 20,
    "status": "ok"
   },
   "vernissa": {
@@ -113,114 +113,10 @@
  "events": [
   {
    "venue": "semifinal",
-   "title": "8.12. 5",
-   "date": "2026-12-15",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2026-12-15/5/123081/",
-   "ticket_url": null
-  },
-  {
-   "venue": "semifinal",
    "title": "9.12. 4",
    "date": "2026-12-16",
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2026-12-16/4/123082/",
-   "ticket_url": null
-  },
-  {
-   "venue": "lepakkomies",
-   "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "url": "https://www.lepis.fi/tapahtumat/alt-xmas-morimus-safety-jacket-uk-cave-moss/",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Antti Hotin pianoluokan konsertti",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/antti-hotin-pianoluokan-konsertti-16-12-2026-2",
-   "ticket_url": null
-  },
-  {
-   "venue": "olarinpanimo",
-   "title": "DOGGY LAGER premiere – KARU INDO & QUIJO LIVE + DJ POLARSOUL",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "url": "https://olarinpanimo.fi/tapahtuma/doggy-lager-premiere-karu-indo-quijo-live-dj-polarsoul/",
-   "ticket_url": null
-  },
-  {
-   "venue": "tavastia",
-   "title": "Don Johnson Big Band X-mas special 2026",
-   "date": "2026-12-16",
-   "time": "20:30",
-   "url": "https://tavastiaklubi.fi/events/2026-12-16/don-johnson-big-band-x-mas-special-2026/120573/",
-   "ticket_url": null
-  },
-  {
-   "venue": "barloose",
-   "title": "Iggy’s Afterwork Naurut",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "url": "https://barloose.com/live/iggys-afterwork-naurut-3/",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Joona Pulkkisen sello-oppilaiden joulumatinea",
-   "date": "2026-12-16",
-   "time": "15:30",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/joona-pulkkisen-sello-oppilaiden-joulumatinea-16-12-2026-2",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Maisterikonsertti: Jemina Manssila, huilu",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/maisterikonsertti-jemina-manssila-huilu-16-12-2026-2",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Maisterikonsertti: Kanon Honda, huilu",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/maisterikonsertti-kanon-honda-huilu-16-12-2026-2",
-   "ticket_url": null
-  },
-  {
-   "venue": "glivelab",
-   "title": "Osmo Ikonen: Joulujuhlat",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "url": "https://glivelab.fi/events/osmo-ikonen-joulujuhlat-6995749fb4588faa143b0271/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "Plusminuszero, Delfoi Road",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "url": "https://www.rocks.fi/tapahtumat/plusminuszero-delfoi-road/",
-   "ticket_url": "https://www.tiketti.fi/tapahtuma/121975"
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "RSO & Dima Slobodeniouk & Helena Juntunen",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/rso-dima-slobodeniouk-helena-juntunen-16-12-2026",
-   "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/15729/21964/"
-  },
-  {
-   "venue": "barloose",
-   "title": "Tappajatomaatit, Pakotie, Rähinäremmi",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "url": "https://barloose.com/live/tappajatomaatit-pakotie-rahinaremmi/",
    "ticket_url": null
   },
   {
@@ -324,7 +220,7 @@
    "title": "Saksofonistien konsertti",
    "date": "2026-12-17",
    "time": "16:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/saksofonistien-konsertti-17-12-2026-2",
+   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/saksofonistien-konsertti-17-12-2026",
    "ticket_url": null
   },
   {
@@ -491,7 +387,7 @@
    "venue": "barloose",
    "title": "The Barefoot Brothers, Fox Confession, Sofia Memphis",
    "date": "2026-12-18",
-   "time": "20:00",
+   "time": "19:30",
    "url": "https://barloose.com/live/9140/",
    "ticket_url": null
   },
@@ -960,11 +856,27 @@
    "ticket_url": "https://www.tiketti.fi/tapahtuma/122796"
   },
   {
+   "venue": "barloose",
+   "title": "New Year, Same Rock: Stråle, Domination Black, Rylos",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "url": "https://barloose.com/live/new-year-same-rock-strale-domination-black-rylos/",
+   "ticket_url": null
+  },
+  {
    "venue": "lepakkomies",
    "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
    "date": "2027-01-02",
    "time": "19:00",
    "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "DJ Pittsburgh Sam’s Witching Hour Club",
+   "date": "2027-01-02",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/dj-pittsburgh-sams-witching-hour-club/",
    "ticket_url": null
   },
   {
@@ -1000,6 +912,14 @@
    "ticket_url": null
   },
   {
+   "venue": "barloose",
+   "title": "See You In Hell: Flame, Mourniaty, Nocturnal Exorcism",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "url": "https://barloose.com/live/see-you-in-hell-flame-mourniaty-nocturnal-exorcism/",
+   "ticket_url": null
+  },
+  {
    "venue": "jaahalli",
    "title": "HIFK - Sport Klo 18:30",
    "date": "2027-01-05",
@@ -1009,7 +929,15 @@
   },
   {
    "venue": "ontherocks",
-   "title": "Numento. Progeny of Sun",
+   "title": "Linkin Park Night! Jumpdafuckup DJs DJMG & Kuuma-Koira",
+   "date": "2027-01-05",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/linkin-park-night-jumpdafuckup-djs-djmg-kuuma-koira/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Numento, Progeny of Sun",
    "date": "2027-01-05",
    "time": "20:00",
    "url": "https://www.rocks.fi/tapahtumat/numento-progeny-of-sun/",
@@ -1166,14 +1094,6 @@
    "time": "08:00",
    "url": "https://linktr.ee/polux.comm",
    "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "Kirkkovene, Kirkkovene & Eero Eksyksissä plays Tyrävyö, Aspesti",
-   "date": "2027-01-09",
-   "time": "20:00",
-   "url": "https://www.rocks.fi/tapahtumat/kirkkovene-kirkkovene-eero-eksyksissa-plays-tyravyo-aspesti/",
-   "ticket_url": "https://www.tiketti.fi/tapahtuma/121690"
   },
   {
    "venue": "aaniwalli",
@@ -1366,6 +1286,14 @@
    "time": "20:00",
    "url": "https://glivelab.fi/events/silmien-takana-virta-yhdessa-6aa903b0b7a25a2b008f4cd9/",
    "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "The Coldest Chapter: Scythe Of Sorrow + Frostbite Terror + Rose Heaven",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/the-coldest-chapter-scythe-of-sorrow-frostbite-terror-rose-heaven/",
+   "ticket_url": "https://www.tiketti.fi/scythe-of-sorrow-frostbite-terror-rose-heaven-lepakkomies-lippuja/121422"
   },
   {
    "venue": "tavastia",
@@ -1565,6 +1493,14 @@
    "date": "2027-01-27",
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/6340BAB588FCC9D054988F19CCD689EA/Chris_Klafford_The_Kitchen_Session_Tour",
+   "ticket_url": null
+  },
+  {
+   "venue": "semifinal",
+   "title": "17.12. Toukokuu, Poukama",
+   "date": "2027-01-28",
+   "time": null,
+   "url": "https://tavastiaklubi.fi/events/2027-01-28/toukokuu-poukama/123579/",
    "ticket_url": null
   },
   {
@@ -2112,6 +2048,14 @@
    "ticket_url": null
   },
   {
+   "venue": "tiivistamo",
+   "title": "K-Freeze Klub",
+   "date": "2027-02-25",
+   "time": "12:30",
+   "url": "https://www.instagram.com/k_freezeklub?bqrl=YmdjbGphdzljN3Ry&utm_source=qr",
+   "ticket_url": null
+  },
+  {
    "venue": "glivelab",
    "title": "Oona Airola & Jiri Kuronen: Maailman parhaat laulut",
    "date": "2027-02-25",
@@ -2149,6 +2093,14 @@
    "date": "2027-02-27",
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2027-02-27/momo-ikarajaton/123470/",
+   "ticket_url": null
+  },
+  {
+   "venue": "tiivistamo",
+   "title": "Alina Burnet + Diogi (S)",
+   "date": "2027-02-27",
+   "time": "17:30",
+   "url": "https://tapahtumat.hel.fi/event/helsinki:agrif7lqhi",
    "ticket_url": null
   },
   {
@@ -2680,6 +2632,14 @@
    "ticket_url": "https://www.tiketti.fi/tapahtuma/123256"
   },
   {
+   "venue": "aaniwalli",
+   "title": "HAVUKRUUNU – SURUJEN SUOMI TOUR 2027 + Cryptic Hatred",
+   "date": "2027-04-03",
+   "time": null,
+   "url": "https://www.aaniwalli.fi/events/2027-04-03-havukruunu__surujen_suomi_tour_2027__cryptic_hatred",
+   "ticket_url": "https://www.tiketti.fi/havukruunu-cryptic-hatred-aaniwalli-helsinki-lippuja/123467"
+  },
+  {
    "venue": "tiivistamo",
    "title": "NEØV, New Tigers (K18)",
    "date": "2027-04-03",
@@ -3089,9 +3049,9 @@
   },
   {
    "venue": "tavastia",
-   "title": "2.12. SKOR & Marko Hietala: Music of King Crimson",
+   "title": "SKOR & Marko Hietala: Music of King Crimson",
    "date": "2027-05-12",
-   "time": null,
+   "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-12/skor-marko-hietala-music-of-king-crimson/122794/",
    "ticket_url": null
   },
