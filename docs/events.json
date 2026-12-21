@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:56:37+03:00",
+ "updated": "2026-12-21T14:32:26+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -10,19 +10,19 @@
   "savoy": {
    "name": "Savoy-teatteri",
    "url": "https://www.savoyteatteri.fi/fi/tapahtumat/tapahtumahaku",
-   "count": 64,
+   "count": 65,
    "status": "ok"
   },
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 21,
+   "count": 19,
    "status": "ok"
   },
   "aaniwalli": {
    "name": "Ääniwalli",
    "url": "https://www.aaniwalli.fi/",
-   "count": 31,
+   "count": 30,
    "status": "ok"
   },
   "glivelab": {
@@ -40,7 +40,7 @@
   "semifinal": {
    "name": "Semifinal",
    "url": "https://tavastiaklubi.fi/semifinal",
-   "count": 34,
+   "count": 33,
    "status": "ok"
   },
   "korjaamo": {
@@ -82,7 +82,7 @@
   "olarinpanimo": {
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
-   "count": 4,
+   "count": 6,
    "status": "ok"
   },
   "allas": {
@@ -94,13 +94,13 @@
   "tiivistamo": {
    "name": "Tiivistämö",
    "url": "https://tiivistamo.fi/tapahtumat/",
-   "count": 19,
+   "count": 21,
    "status": "ok"
   },
   "musiikkitalo": {
    "name": "Musiikkitalo",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat",
-   "count": 5,
+   "count": 4,
    "status": "ok"
   },
   "vernissa": {
@@ -112,68 +112,12 @@
  },
  "events": [
   {
-   "venue": "semifinal",
-   "title": "12.12. 1",
-   "date": "2026-12-19",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2026-12-19/1/123085/",
-   "ticket_url": null
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE (JULKKARIT & KAHDEN SETIN ERIKOISKEIKKA)",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "url": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337",
-   "ticket_url": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337"
-  },
-  {
-   "venue": "tiivistamo",
-   "title": "Hanad Bandz",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "url": "https://www.tickettailor.com/events/hanadbandzeuropetour",
-   "ticket_url": null
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "LADI",
-   "date": "2026-12-19",
-   "time": "23:30",
-   "url": "https://www.facebook.com/events/2704996089915971/",
-   "ticket_url": "https://www.facebook.com/events/2704996089915971/"
-  },
-  {
-   "venue": "aaniwalli",
-   "title": "Obsidian presents: Wompmas",
-   "date": "2026-12-19",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-19-obsidian_presents_wompmas",
-   "ticket_url": "https://www.eventu.al/en/event/10775/finland/helsinki/obsidian-presents-wompmas"
-  },
-  {
    "venue": "kuudeslinja",
    "title": "AFRO SUNDAY â DETTY DECEMBER SPECIAL",
    "date": "2026-12-20",
    "time": "04:30",
    "url": "https://kide.app/events/9f7453da-326a-479f-9953-4c010ae8894d",
    "ticket_url": "https://kide.app/events/9f7453da-326a-479f-9953-4c010ae8894d"
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Joulun taikaa",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/joulun-taikaa-20-12-2026",
-   "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/15916/22612/"
-  },
-  {
-   "venue": "aaniwalli",
-   "title": "TÝR (FO) - Valhalla Calling Europe Tour 2026",
-   "date": "2026-12-20",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-20-tr_fo__valhalla_calling_europe_tour_2026",
-   "ticket_url": "https://www.ticketmaster.fi/event/386000473"
   },
   {
    "venue": "olarinpanimo",
@@ -187,7 +131,7 @@
    "venue": "semifinal",
    "title": "ANI - Akustinen Ilta",
    "date": "2026-12-22",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-22/ani-akustinen-ilta/122634/",
    "ticket_url": null
   },
@@ -235,7 +179,7 @@
    "venue": "semifinal",
    "title": "Kosto (EP-julkkarit), Arseeni",
    "date": "2026-12-26",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-26/kosto-ep-julkkarit-arseeni/121117/",
    "ticket_url": null
   },
@@ -283,7 +227,7 @@
    "venue": "semifinal",
    "title": "Tatskatyttöjen Tapsantanssit",
    "date": "2026-12-26",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-26/tatskatyttojen-tapsantanssit/121970/",
    "ticket_url": null
   },
@@ -323,7 +267,7 @@
    "venue": "semifinal",
    "title": "Hauta Wizard, E. Sydänpuu & Veren Vangit",
    "date": "2026-12-30",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2026-12-30/hauta-wizard-e-sydanpuu-veren-vangit/122680/",
    "ticket_url": null
   },
@@ -499,7 +443,7 @@
    "venue": "semifinal",
    "title": "Kaikkeus, Vaasa Palaa",
    "date": "2027-01-02",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-02/kaikkeus-vaasa-palaa/121615/",
    "ticket_url": null
   },
@@ -571,7 +515,7 @@
    "venue": "semifinal",
    "title": "Muddy Moonshine, Northeast Gale, Psykentucky",
    "date": "2027-01-07",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-07/muddy-moonshine-northeast-gale-psykentucky/121730/",
    "ticket_url": null
   },
@@ -643,7 +587,7 @@
    "venue": "semifinal",
    "title": "Einvigi, The Mist from the Mountains, Venenum Dei + DJ Melkor",
    "date": "2027-01-08",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-08/einvigi-the-mist-from-the-mountains-venunum-dei/120784/",
    "ticket_url": null
   },
@@ -763,7 +707,7 @@
    "venue": "semifinal",
    "title": "Satu Lii, Hanhani",
    "date": "2027-01-09",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-09/satu-lii-hanhani/122681/",
    "ticket_url": null
   },
@@ -867,7 +811,7 @@
    "venue": "semifinal",
    "title": "Kuudesta Kymmeneen",
    "date": "2027-01-15",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
    "ticket_url": null
   },
@@ -1037,6 +981,14 @@
    "date": "2027-01-20",
    "time": "20:00",
    "url": "https://www.lepis.fi/tapahtumat/mongrols-silent-circle-sunvoyeur/",
+   "ticket_url": null
+  },
+  {
+   "venue": "olarinpanimo",
+   "title": "PRODJFINLAND: Illanistujaiset",
+   "date": "2027-01-20",
+   "time": "17:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/prodjfinland-illanistujaiset/",
    "ticket_url": null
   },
   {
@@ -1232,6 +1184,14 @@
    "ticket_url": null
   },
   {
+   "venue": "tiivistamo",
+   "title": "KY-Speksi 2027: Kultavarvas ja kaksi Anttia",
+   "date": "2027-01-28",
+   "time": "16:00",
+   "url": "https://kyspeksi.net/kultavarvas-ja-kaksi-anttia",
+   "ticket_url": null
+  },
+  {
    "venue": "glivelab",
    "title": "Markku Kanerva: Bright White Light (levynjulkkarit)",
    "date": "2027-01-28",
@@ -1269,6 +1229,14 @@
    "date": "2027-01-29",
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2027-01-29/helsinski-levyjulkkarit/120804/",
+   "ticket_url": null
+  },
+  {
+   "venue": "tiivistamo",
+   "title": "KY-Speksi 2027: Kultavarvas ja kaksi Anttia",
+   "date": "2027-01-29",
+   "time": "16:00",
+   "url": "https://kyspeksi.net/kultavarvas-ja-kaksi-anttia",
    "ticket_url": null
   },
   {
@@ -1318,6 +1286,22 @@
    "time": "16:00",
    "url": "https://helsinginjaahalli.fi/events/hifk-jukurit-klo-1600",
    "ticket_url": "https://www.ticketmaster.fi/event/hifk-jukurit-lippuja/1720601012"
+  },
+  {
+   "venue": "tiivistamo",
+   "title": "KY-Speksi 2027: Kultavarvas ja kaksi Anttia",
+   "date": "2027-01-30",
+   "time": "14:00",
+   "url": "https://kyspeksi.net/kultavarvas-ja-kaksi-anttia",
+   "ticket_url": null
+  },
+  {
+   "venue": "olarinpanimo",
+   "title": "Keikkamösäytys!: Airuet, Draamakuu, Lentävä Sirkkeli, Raptus",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/keikkamosaytys-airuet-draamakuu-lentava-sirkkeli-raptus/",
+   "ticket_url": null
   },
   {
    "venue": "savoy",
@@ -1403,7 +1387,7 @@
    "venue": "semifinal",
    "title": "Säilä, Lempi Elo, Krampus Vie!",
    "date": "2027-02-05",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-02-05/saila-lempi-elo-krampus-vie/122989/",
    "ticket_url": null
   },
@@ -1539,7 +1523,7 @@
    "venue": "semifinal",
    "title": "Aukusti Koivisto",
    "date": "2027-02-12",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-02-12/aukusti-koivisto/121417/",
    "ticket_url": null
   },
@@ -1883,7 +1867,7 @@
    "venue": "semifinal",
    "title": "MOMO",
    "date": "2027-02-27",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-02-27/momo/121407/",
    "ticket_url": null
   },
@@ -2070,6 +2054,14 @@
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-12/markus-krunegard-swe/122489/",
    "ticket_url": null
+  },
+  {
+   "venue": "aaniwalli",
+   "title": "Antti Autio – 10 vuotta sateita -juhlakiertue",
+   "date": "2027-03-13",
+   "time": null,
+   "url": "https://www.aaniwalli.fi/events/2027-03-13-antti_autio__10_vuotta_sateita_juhlakiertue",
+   "ticket_url": "https://www.tiketti.fi/10-vuotta-sateita-juhlakiertue-antti-autio-aaniwalli-lippuja/123633"
   },
   {
    "venue": "savoy",
@@ -2595,7 +2587,7 @@
    "venue": "semifinal",
    "title": "Tramhaus (NL)",
    "date": "2027-04-20",
-   "time": "19:30",
+   "time": "20:00",
    "url": "https://tavastiaklubi.fi/events/2027-04-20/tramhaus-nl/119101/",
    "ticket_url": null
   },
@@ -3093,6 +3085,14 @@
    "date": "2027-11-15",
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-11-15/henge-uk/122018/",
+   "ticket_url": null
+  },
+  {
+   "venue": "savoy",
+   "title": "Eini Mun vuodet 50v-juhlakonsertti",
+   "date": "2027-12-09",
+   "time": "17:00",
+   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/E249E1321EA05B935946AC54746CE0DE/Eini_Mun_vuodet_50v-juhlakonsertti",
    "ticket_url": null
   },
   {
