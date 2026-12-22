@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:32:26+03:00",
+ "updated": "2026-12-22T14:00:53+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -16,19 +16,19 @@
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 19,
+   "count": 21,
    "status": "ok"
   },
   "aaniwalli": {
    "name": "Ääniwalli",
    "url": "https://www.aaniwalli.fi/",
-   "count": 30,
+   "count": 31,
    "status": "ok"
   },
   "glivelab": {
    "name": "G Livelab Helsinki",
    "url": "https://glivelab.fi/",
-   "count": 44,
+   "count": 45,
    "status": "ok"
   },
   "tavastia": {
@@ -82,7 +82,7 @@
   "olarinpanimo": {
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
-   "count": 6,
+   "count": 5,
    "status": "ok"
   },
   "allas": {
@@ -111,22 +111,6 @@
   }
  },
  "events": [
-  {
-   "venue": "kuudeslinja",
-   "title": "AFRO SUNDAY â DETTY DECEMBER SPECIAL",
-   "date": "2026-12-20",
-   "time": "04:30",
-   "url": "https://kide.app/events/9f7453da-326a-479f-9953-4c010ae8894d",
-   "ticket_url": "https://kide.app/events/9f7453da-326a-479f-9953-4c010ae8894d"
-  },
-  {
-   "venue": "olarinpanimo",
-   "title": "SEITANKINKKUBINGO",
-   "date": "2026-12-21",
-   "time": "18:00",
-   "url": "https://olarinpanimo.fi/tapahtuma/seitankinkkubingo/",
-   "ticket_url": null
-  },
   {
    "venue": "semifinal",
    "title": "ANI - Akustinen Ilta",
@@ -470,6 +454,14 @@
    "time": "19:00",
    "url": "https://barloose.com/live/see-you-in-hell-flame-mourniaty-nocturnal-exorcism/",
    "ticket_url": null
+  },
+  {
+   "venue": "kuudeslinja",
+   "title": "WORST PARTYYY AT KUUDES LINJA",
+   "date": "2027-01-02",
+   "time": "23:30",
+   "url": "https://www.eventu.al/en/event/10947/",
+   "ticket_url": "https://www.eventu.al/en/event/10947/"
   },
   {
    "venue": "jaahalli",
@@ -1625,10 +1617,10 @@
   },
   {
    "venue": "glivelab",
-   "title": "Misha",
+   "title": "Misha feat. Jussi Halme",
    "date": "2027-02-18",
    "time": "19:00",
-   "url": "https://glivelab.fi/events/misha-6b213e93ba526362b80158f8/",
+   "url": "https://glivelab.fi/events/misha-feat-jussi-halme-6b213e93ba526362b80158f8/",
    "ticket_url": null
   },
   {
@@ -1688,20 +1680,20 @@
    "ticket_url": "https://www.eventu.al/en/event/11200/finland/helsinki/void-presents-simula-uk"
   },
   {
-   "venue": "semifinal",
-   "title": "7.12. Kastehelmi: Eiks oo ihanaa rakastaa",
-   "date": "2027-02-20",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-02-20/kastehelmi-eiks-oo-ihanaa-rakastaa/123211/",
-   "ticket_url": null
-  },
-  {
    "venue": "aaniwalli",
    "title": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX",
    "date": "2027-02-20",
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-02-20-helsinki_deathfest__caught_in_a_death_metal_vortex",
    "ticket_url": "https://www.eventu.al/en/event/11039/finland/helsinki/helsinki-deathfest-caught-death-metal-vortex"
+  },
+  {
+   "venue": "semifinal",
+   "title": "Kastehelmi: Eiks oo ihanaa rakastaa",
+   "date": "2027-02-20",
+   "time": "20:00",
+   "url": "https://tavastiaklubi.fi/events/2027-02-20/kastehelmi-eiks-oo-ihanaa-rakastaa/123211/",
+   "ticket_url": null
   },
   {
    "venue": "tiivistamo",
@@ -2144,6 +2136,14 @@
    "ticket_url": "https://www.tiketti.fi/svart-rida-se-kuudes-linja-helsinki-lippuja/122967"
   },
   {
+   "venue": "kuudeslinja",
+   "title": "ALKUILLAN KONSERTTI: KUTOSEN HUMPPAFESTIVAALI â PERJANTAI",
+   "date": "2027-03-19",
+   "time": "19:00",
+   "url": "https://www.tiketti.fi/kutosen-humppafestivaali-kuudes-linja-helsinki-lippuja/123402",
+   "ticket_url": "https://www.tiketti.fi/kutosen-humppafestivaali-kuudes-linja-helsinki-lippuja/123402"
+  },
+  {
    "venue": "glivelab",
    "title": "Eternal Erection",
    "date": "2027-03-19",
@@ -2174,6 +2174,14 @@
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2027-03-19/pro-widow-20-years/122982/",
    "ticket_url": null
+  },
+  {
+   "venue": "kuudeslinja",
+   "title": "ALKUILLAN KONSERTTI: KUTOSEN HUMPPAFESTIVAALI â LAUANTAI",
+   "date": "2027-03-20",
+   "time": "19:00",
+   "url": "https://www.tiketti.fi/kutosen-humppafestivaali-kuudes-linja-helsinki-lippuja/123402",
+   "ticket_url": "https://www.tiketti.fi/kutosen-humppafestivaali-kuudes-linja-helsinki-lippuja/123402"
   },
   {
    "venue": "tavastia",
@@ -2360,6 +2368,14 @@
    "ticket_url": null
   },
   {
+   "venue": "aaniwalli",
+   "title": "MALLA (EP release)",
+   "date": "2027-04-02",
+   "time": null,
+   "url": "https://www.aaniwalli.fi/events/2027-04-02-malla_ep_release",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123719"
+  },
+  {
    "venue": "glivelab",
    "title": "Stig",
    "date": "2027-04-02",
@@ -2440,14 +2456,6 @@
    "ticket_url": null
   },
   {
-   "venue": "tavastia",
-   "title": "7.12. Ursus Factory 555",
-   "date": "2027-04-09",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-04-09/ursus-factory-555/123156/",
-   "ticket_url": null
-  },
-  {
    "venue": "savoy",
    "title": "Les Ballets Trockadero de Monte Carlo",
    "date": "2027-04-09",
@@ -2472,6 +2480,14 @@
    "ticket_url": "https://www.tiketti.fi/tapahtuma/123179"
   },
   {
+   "venue": "tavastia",
+   "title": "Ursus Factory 555",
+   "date": "2027-04-09",
+   "time": "20:30",
+   "url": "https://tavastiaklubi.fi/events/2027-04-09/ursus-factory-555/123156/",
+   "ticket_url": null
+  },
+  {
    "venue": "jaahalli",
    "title": "ARES - TRILOGIA",
    "date": "2027-04-10",
@@ -2486,6 +2502,14 @@
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-04-10-anna_tsuchiya_jp",
    "ticket_url": "https://my.weezevent.com/anna-tsuchiya-helsinki"
+  },
+  {
+   "venue": "glivelab",
+   "title": "M",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "url": "https://glivelab.fi/events/m-6adf4b3bad633bb0ea4be0be/",
+   "ticket_url": null
   },
   {
    "venue": "tavastia",
@@ -2736,14 +2760,6 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "7.12. Nyrkki-Kyllikki",
-   "date": "2027-05-07",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-05-07/nyrkki-kyllikki/123104/",
-   "ticket_url": null
-  },
-  {
    "venue": "tavastia",
    "title": "KUUMAA",
    "date": "2027-05-07",
@@ -2757,6 +2773,14 @@
    "date": "2027-05-07",
    "time": "16:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/E9105A0C673018268637127A69FF89DF/Laura_Haimila_Ursula_Herlin_Pari_juttuu_-stand_up_-esitys",
+   "ticket_url": null
+  },
+  {
+   "venue": "semifinal",
+   "title": "Nyrkki-Kyllikki",
+   "date": "2027-05-07",
+   "time": "20:00",
+   "url": "https://tavastiaklubi.fi/events/2027-05-07/nyrkki-kyllikki/123104/",
    "ticket_url": null
   },
   {
