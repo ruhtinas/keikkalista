@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:11:35+03:00",
+ "updated": "2026-12-24T14:12:03+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -888,20 +888,20 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "9.12. Averlanche, Canvas of Silence, Satra",
-   "date": "2027-01-16",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-16/averlanche-canvas-of-silence-satra/123216/",
-   "ticket_url": null
-  },
-  {
    "venue": "kuudeslinja",
    "title": "ALKUILLAN KONSERTTI: DEMONIC DEATH JUDGE â SEAWEED 10 YEAR ANNIVERSARY + SUNNIVA + ELEKTRUS EREKTUS",
    "date": "2027-01-16",
    "time": "19:00",
    "url": "https://www.tiketti.fi/demonic-death-judge-sunniva-elektrus-erektus-kuudes-linja-lippuja/121367",
    "ticket_url": "https://www.tiketti.fi/demonic-death-judge-sunniva-elektrus-erektus-kuudes-linja-lippuja/121367"
+  },
+  {
+   "venue": "semifinal",
+   "title": "Averlanche, Canvas of Silence, Satra",
+   "date": "2027-01-16",
+   "time": "19:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-16/averlanche-canvas-of-silence-satra/123216/",
+   "ticket_url": null
   },
   {
    "venue": "savoy",
@@ -968,14 +968,6 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "9.12. Joka v*tun keskiviikko: André Wickström",
-   "date": "2027-01-20",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-20/joka-vtun-keskiviikko-andre-wickstrom/123221/",
-   "ticket_url": null
-  },
-  {
    "venue": "tavastia",
    "title": "Frank Zappa Memorial Pancake Breakfast",
    "date": "2027-01-20",
@@ -990,6 +982,14 @@
    "time": "18:30",
    "url": "https://helsinginjaahalli.fi/events/hifk-kalpa-10-01-klo-1830",
    "ticket_url": "https://www.ticketmaster.fi/event/hifk-kalpa-lippuja/1919716213"
+  },
+  {
+   "venue": "semifinal",
+   "title": "Joka v*tun keskiviikko: André Wickström",
+   "date": "2027-01-20",
+   "time": "19:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-20/joka-vtun-keskiviikko-andre-wickstrom/123221/",
+   "ticket_url": null
   },
   {
    "venue": "lepakkomies",
@@ -1168,19 +1168,19 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "9.12. Joka v*tun keskiviikko: Joel Makengo",
-   "date": "2027-01-27",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-27/joka-vtun-keskiviikko-joel-makengo/123222/",
-   "ticket_url": null
-  },
-  {
    "venue": "savoy",
    "title": "Chris Kläfford – The Kitchen Session Tour",
    "date": "2027-01-27",
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/6340BAB588FCC9D054988F19CCD689EA/Chris_Klafford_The_Kitchen_Session_Tour",
+   "ticket_url": null
+  },
+  {
+   "venue": "semifinal",
+   "title": "Joka v*tun keskiviikko: Joel Makengo",
+   "date": "2027-01-27",
+   "time": "19:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-27/joka-vtun-keskiviikko-joel-makengo/123222/",
    "ticket_url": null
   },
   {
@@ -2329,9 +2329,9 @@
   },
   {
    "venue": "tavastia",
-   "title": "9.12. Häiriköt Allstars plays Ramones, Braineaters plays Misfits",
+   "title": "Häiriköt Allstars plays Ramones, Braineaters plays Misfits",
    "date": "2027-03-27",
-   "time": null,
+   "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-27/hairikot-allstars-plays-ramones-braineaters-plays-misfits/123213/",
    "ticket_url": null
   },
@@ -2913,9 +2913,9 @@
   },
   {
    "venue": "tavastia",
-   "title": "9.12. SUNN O))) - 'Amplify Life' 2027 Tour",
+   "title": "SUNN O))) - 'Amplify Life' 2027 Tour",
    "date": "2027-05-17",
-   "time": null,
+   "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-17/sunn-o/123031/",
    "ticket_url": null
   },
