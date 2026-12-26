@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:21:37+03:00",
+ "updated": "2026-12-26T13:50:41+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -83,7 +83,7 @@
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
    "count": 0,
-   "status": "error: HTTPSConnectionPool(host='olarinpanimo.fi', port=443): Max retries exceeded with url: /tapahtumat/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='olarinpanimo.fi', port=443) at 0x7fa519249790>, 'Connection to olarinpanimo.fi timed out. (connect timeout=30)'))"
+   "status": "error: HTTPSConnectionPool(host='olarinpanimo.fi', port=443): Max retries exceeded with url: /tapahtumat/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='olarinpanimo.fi', port=443) at 0x7f263265d4f0>, 'Connection to olarinpanimo.fi timed out. (connect timeout=30)'))"
   },
   "allas": {
    "name": "Allas Live",
@@ -106,7 +106,7 @@
   "vernissa": {
    "name": "Vernissa (Tikkurila)",
    "url": "https://www.stadissa.fi/paikat/394/kulttuuritehdas-vernissa",
-   "count": 0,
+   "count": 3,
    "status": "ok"
   }
  },
@@ -624,6 +624,14 @@
    "ticket_url": null
   },
   {
+   "venue": "vernissa",
+   "title": "Helsinki-Vantaa",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "url": "https://www.stadissa.fi/tapahtumat/118716/helsinki-vantaa",
+   "ticket_url": null
+  },
+  {
    "venue": "tiivistamo",
    "title": "Kreativ Clash: Jimmy Yudat (FRA)",
    "date": "2027-01-17",
@@ -664,20 +672,20 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "11.12. Jasmin Ola, Helsinki Panic, Toinen Minä",
-   "date": "2027-01-21",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-21/jasmin-ola-helsinki-panic-toinen-mina/123269/",
-   "ticket_url": null
-  },
-  {
    "venue": "kuudeslinja",
    "title": "HERO DISHONEST + YDINPERHE + PUNIO + POISON CHURCH",
    "date": "2027-01-21",
    "time": "19:00",
    "url": "https://www.tiketti.fi/hero-dishonest-ydinperhe-punio-poison-church-kuudes-linja-lippuja/123460",
    "ticket_url": "https://www.tiketti.fi/hero-dishonest-ydinperhe-punio-poison-church-kuudes-linja-lippuja/123460"
+  },
+  {
+   "venue": "semifinal",
+   "title": "Jasmin Ola, Helsinki Panic, Toinen Minä",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-21/jasmin-ola-helsinki-panic-toinen-mina/123269/",
+   "ticket_url": null
   },
   {
    "venue": "aaniwalli",
@@ -733,6 +741,14 @@
    "date": "2027-01-22",
    "time": "15:00",
    "url": "https://tapahtumat.hel.fi/event/helsinki:agrfi3epzy",
+   "ticket_url": null
+  },
+  {
+   "venue": "vernissa",
+   "title": "Surma",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "url": "https://www.stadissa.fi/tapahtumat/118717/surma",
    "ticket_url": null
   },
   {
@@ -1021,6 +1037,14 @@
    "date": "2027-02-06",
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/2F0A9C87EAC5F828E46969E83E4FCF23/C_a_Flamenca_La_Lupi_Lo_in_dito",
+   "ticket_url": null
+  },
+  {
+   "venue": "vernissa",
+   "title": "Indie Fest Viii: Lempi Elo, Hardly Sisters, Kadi Vija ...",
+   "date": "2027-02-06",
+   "time": "19:30",
+   "url": "https://www.stadissa.fi/tapahtumat/118719/indie-fest-viii-lempi-elo-hardly-sisters-kadi-vija-soolo",
    "ticket_url": null
   },
   {
@@ -2193,9 +2217,9 @@
   },
   {
    "venue": "tavastia",
-   "title": "11.12. Honey B & T-Bones (Levyjulkkarit)",
+   "title": "Honey B & T-Bones (Levyjulkkarit)",
    "date": "2027-04-20",
-   "time": null,
+   "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-20/honey-b-t-bones-levyjulkkarit/123236/",
    "ticket_url": null
   },
@@ -2617,9 +2641,9 @@
   },
   {
    "venue": "tavastia",
-   "title": "11.12. Leo Middea (BRA)",
+   "title": "Leo Middea (BRA)",
    "date": "2027-09-26",
-   "time": null,
+   "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-09-26/leo-middea-bra/123244/",
    "ticket_url": null
   },
