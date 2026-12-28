@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:58:37+03:00",
+ "updated": "2026-12-28T15:49:56+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -16,13 +16,13 @@
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 24,
+   "count": 22,
    "status": "ok"
   },
   "aaniwalli": {
    "name": "Ääniwalli",
    "url": "https://www.aaniwalli.fi/",
-   "count": 31,
+   "count": 30,
    "status": "ok"
   },
   "glivelab": {
@@ -111,30 +111,6 @@
   }
  },
  "events": [
-  {
-   "venue": "aaniwalli",
-   "title": "CNNCT Presents YOTTO+",
-   "date": "2026-12-26",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-26-cnnct_presents_yotto",
-   "ticket_url": "https://www.kickets.com/event/199/cnnct-presents-yotto-2026"
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "PAHA VAANII x GUILTY PLEASURES",
-   "date": "2026-12-26",
-   "time": "04:30",
-   "url": "https://www.eventu.al/en/event/11267/finland/helsinki/paha-vaanii-x-guilty-pleasures",
-   "ticket_url": "https://www.eventu.al/en/event/11267/finland/helsinki/paha-vaanii-x-guilty-pleasures"
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "AFRO SUNDAY",
-   "date": "2026-12-27",
-   "time": "04:30",
-   "url": "https://kide.app/events/fdb70e52-d9f1-4e31-9c2d-f95b3a195b4a",
-   "ticket_url": "https://kide.app/events/fdb70e52-d9f1-4e31-9c2d-f95b3a195b4a"
-  },
   {
    "venue": "tavastia",
    "title": "Asa: Terveisiä kaaoksesta 20v",
@@ -299,7 +275,7 @@
    "venue": "barloose",
    "title": "New Year, Same Rock: Stråle, Domination Black, Rylos",
    "date": "2027-01-01",
-   "time": "08:00",
+   "time": "20:30",
    "url": "https://barloose.com/live/new-year-same-rock-strale-domination-black-rylos/",
    "ticket_url": null
   },
