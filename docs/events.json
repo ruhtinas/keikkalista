@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:01:38+03:00",
+ "updated": "2026-12-30T14:35:02+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -16,7 +16,7 @@
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 24,
+   "count": 25,
    "status": "ok"
   },
   "aaniwalli": {
@@ -34,13 +34,13 @@
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 84,
+   "count": 83,
    "status": "ok"
   },
   "semifinal": {
    "name": "Semifinal",
    "url": "https://tavastiaklubi.fi/semifinal",
-   "count": 31,
+   "count": 33,
    "status": "ok"
   },
   "korjaamo": {
@@ -52,14 +52,14 @@
   "lepakkomies": {
    "name": "Lepakkomies",
    "url": "https://www.lepis.fi/tapahtumat/",
-   "count": 0,
-   "status": "error: HTTPSConnectionPool(host='www.lepis.fi', port=443): Max retries exceeded with url: /tapahtumat/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+   "count": 18,
+   "status": "ok"
   },
   "ontherocks": {
    "name": "On The Rocks",
    "url": "https://www.rocks.fi/tapahtumat/",
-   "count": 0,
-   "status": "error: HTTPSConnectionPool(host='www.rocks.fi', port=443): Max retries exceeded with url: /tapahtumat/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
+   "count": 18,
+   "status": "ok"
   },
   "veikkausarena": {
    "name": "Veikkaus Arena",
@@ -70,8 +70,8 @@
   "jaahalli": {
    "name": "Helsingin Jäähalli",
    "url": "https://helsinginjaahalli.fi/tapahtumat",
-   "count": 0,
-   "status": "error: HTTPSConnectionPool(host='helsinginjaahalli.fi', port=443): Max retries exceeded with url: /tapahtumat (Caused by NewConnectionError(\"HTTPSConnection(host='helsinginjaahalli.fi', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   "count": 19,
+   "status": "ok"
   },
   "barloose": {
    "name": "Bar Loose",
@@ -82,8 +82,8 @@
   "olarinpanimo": {
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
-   "count": 0,
-   "status": "error: HTTPSConnectionPool(host='olarinpanimo.fi', port=443): Max retries exceeded with url: /tapahtumat/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='olarinpanimo.fi', port=443) at 0x7fd845cc1580>, 'Connection to olarinpanimo.fi timed out. (connect timeout=30)'))"
+   "count": 6,
+   "status": "ok"
   },
   "allas": {
    "name": "Allas Live",
@@ -112,11 +112,11 @@
  },
  "events": [
   {
-   "venue": "tavastia",
-   "title": "Asa: Terveisiä kaaoksesta 20v",
-   "date": "2026-12-29",
-   "time": "20:30",
-   "url": "https://tavastiaklubi.fi/events/2026-12-29/asa-terveisia-kaaoksesta-20v/121190/",
+   "venue": "lepakkomies",
+   "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
    "ticket_url": null
   },
   {
@@ -155,8 +155,16 @@
    "venue": "tavastia",
    "title": "Erika Vikman",
    "date": "2026-12-31",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2026-12-31/erika-vikman/120581/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
    "ticket_url": null
   },
   {
@@ -176,11 +184,43 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "New Year Super Banger Disco! DJ John Curtain & friends",
+   "date": "2026-12-31",
+   "time": "23:45",
+   "url": "https://www.rocks.fi/tapahtumat/new-year-super-banger-disco-dj-john-curtain-friends/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "New Year’s Eve with Shiraz Lane & special guest Kormus",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "url": "https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121098"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "QUEER YEAR’S DISCO",
+   "date": "2026-12-31",
+   "time": "23:30",
+   "url": "https://www.lepis.fi/tapahtumat/queer-years-disco/",
+   "ticket_url": null
+  },
+  {
    "venue": "savoy",
    "title": "Savoyn uusivuosi: Vilma Jää",
    "date": "2026-12-31",
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/DFA2795E41D4C83CB92185E1E5FAFC67/Savoyn_uusivuosi_Vilma_Jaa",
+   "ticket_url": null
+  },
+  {
+   "venue": "olarinpanimo",
+   "title": "UUSI VUOSI!",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/uusi-vuosi/",
    "ticket_url": null
   },
   {
@@ -200,12 +240,36 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Club Anvil – New Year’s Day Edition",
+   "date": "2027-01-01",
+   "time": "23:00",
+   "url": "https://www.rocks.fi/tapahtumat/club-anvil-new-years-day-edition/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Hola Ghost (DK), Black Magic Six, Hauntees",
    "date": "2027-01-01",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-01/hola-ghost-dk-black-magic-six-hauntees/121816/",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Krypta, Hauta Wizard",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/krypta-hauta-wizard/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/122796"
   },
   {
    "venue": "barloose",
@@ -214,6 +278,46 @@
    "time": "20:30",
    "url": "https://barloose.com/live/new-year-same-rock-strale-domination-black-rylos/",
    "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "PARENTAL ADVISORY GOES METAL! DJMG",
+   "date": "2027-01-01",
+   "time": "01:00",
+   "url": "https://www.lepis.fi/tapahtumat/parental-advisory-goes-metal-djmg/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "DJ Pittsburgh Sam’s Witching Hour Club",
+   "date": "2027-01-02",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/dj-pittsburgh-sams-witching-hour-club/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "HIFK - Tappara Klo 16:00",
+   "date": "2027-01-02",
+   "time": "16:00",
+   "url": "https://helsinginjaahalli.fi/events/hifk-tappara-31-01-klo-1500",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-tappara-lippuja/188181527"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Jonne (levyjulkkarit), Shaman, The Paisleys",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/jonne-levyjulkkarit-shaman-the-paisleys/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121374"
   },
   {
    "venue": "semifinal",
@@ -232,10 +336,18 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "PARENTAL ADVISORY GOES METAL! DJMG",
+   "date": "2027-01-02",
+   "time": "00:00",
+   "url": "https://www.lepis.fi/tapahtumat/parental-advisory-goes-metal-djmg-2/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Red Eleven plays Faith No More feat. Ville Tuomi",
    "date": "2027-01-02",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-02/red-eleven-plays-faith-no-more-feat-ville-tuomi/121820/",
    "ticket_url": null
   },
@@ -256,10 +368,42 @@
    "ticket_url": "https://www.eventu.al/en/event/10947/"
   },
   {
+   "venue": "jaahalli",
+   "title": "HIFK - Sport Klo 18:30",
+   "date": "2027-01-05",
+   "time": "18:30",
+   "url": "https://helsinginjaahalli.fi/events/hifk-sport-18-12-klo-1830",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-sport-lippuja/1211575739"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Linkin Park Night! Jumpdafuckup DJs DJMG & Kuuma-Koira",
+   "date": "2027-01-05",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/linkin-park-night-jumpdafuckup-djs-djmg-kuuma-koira/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Numento, Progeny of Sun",
+   "date": "2027-01-05",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/numento-progeny-of-sun/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123499"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Alkuaine + Villit Nautinnot + Miukumauku",
+   "date": "2027-01-06",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/alkuaine-villit-nautinnot-miukumauku/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Vörjeans",
    "date": "2027-01-06",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-06/vorjeans/120382/",
    "ticket_url": null
   },
@@ -280,10 +424,18 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Rocks Goes Rap vol. 3: Jesse Jason, Henri Noire, Rottweiler, Nuori Tuomas, DJ Helinä",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/rocks-goes-rap-vol-3-jesse-jason-henri-noire-rottweiler-nuori-tuomas-dj-helina/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123011"
+  },
+  {
    "venue": "tavastia",
    "title": "Vörjeans",
    "date": "2027-01-07",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-07/vorjeans/120310/",
    "ticket_url": null
   },
@@ -304,6 +456,22 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Berlin Project III – David Bowie 80th Anniversary Tribute Show",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/berlin-project-iii-david-bowie-80th-anniversary-tribute-show/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121375"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Bowie Nights!",
+   "date": "2027-01-08",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/bowie-nights/",
+   "ticket_url": null
+  },
+  {
    "venue": "barloose",
    "title": "David Bowie -disko",
    "date": "2027-01-08",
@@ -320,6 +488,30 @@
    "ticket_url": null
   },
   {
+   "venue": "kuudeslinja",
+   "title": "GEMZ â THE ULTIMATE POP PARTY",
+   "date": "2027-01-08",
+   "time": "23:45",
+   "url": "https://kuudeslinja.com/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "HIFK - Ässät Klo 18:30",
+   "date": "2027-01-08",
+   "time": "18:30",
+   "url": "https://helsinginjaahalli.fi/events/hifk-assat-21-11-klo-1830",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-assat-lippuja/1295334178"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Pop After Dark: Uhrisavu + Snowed Out + Platronic",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/pop-after-dark-uhrisavu-snowed-out-platronic/",
+   "ticket_url": null
+  },
+  {
    "venue": "barloose",
    "title": "Rami Helin Presents, Spotless Souls",
    "date": "2027-01-08",
@@ -328,10 +520,26 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "STEREOVIZIJA",
+   "date": "2027-01-08",
+   "time": "00:00",
+   "url": "https://www.lepis.fi/tapahtumat/stereovizija/",
+   "ticket_url": null
+  },
+  {
+   "venue": "olarinpanimo",
+   "title": "The High Tydes, Röökipaikka",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/the-high-tydes-levyjulkkarit-rookipaikka/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Vörjeans",
    "date": "2027-01-08",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-08/vorjeans/120422/",
    "ticket_url": null
   },
@@ -344,12 +552,36 @@
    "ticket_url": "https://www.tiketti.fi/bad-apples-plays-guns-n-roses-museo-plays-muse-kuudes-linja-lippuja/121701"
   },
   {
+   "venue": "lepakkomies",
+   "title": "BISA + Irrational Cause + Admire the Grim",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/bisa-irrational-cause-admire-the-grim/",
+   "ticket_url": "https://www.tiketti.fi/bisa-irrational-cause-admire-the-grim-lepakkomies-helsinki-lippuja/118712"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Club Markkinavako",
+   "date": "2027-01-09",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/club-markkinavako/",
+   "ticket_url": null
+  },
+  {
    "venue": "tiivistamo",
    "title": "Helsinki Fingerboard Open (S)",
    "date": "2027-01-09",
    "time": "08:00",
    "url": "https://linktr.ee/polux.comm",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Kirkkovene, Kirkkovene & Eero Eksyksissä plays Tyrävyö, Aspesti",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/kirkkovene-kirkkovene-eero-eksyksissa-plays-tyravyo-aspesti/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/121690"
   },
   {
    "venue": "aaniwalli",
@@ -368,6 +600,14 @@
    "ticket_url": null
   },
   {
+   "venue": "olarinpanimo",
+   "title": "Rotten Cacophony Vol.I",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/rotten-cacophony-vol-i/",
+   "ticket_url": null
+  },
+  {
    "venue": "semifinal",
    "title": "Satu Lii, Hanhani",
    "date": "2027-01-09",
@@ -379,7 +619,7 @@
    "venue": "tavastia",
    "title": "TIISU - Päätöskeikka, Juha-Matti Paska",
    "date": "2027-01-09",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-09/tiisu-paatoskeikka-juha-matti-paska/121453/",
    "ticket_url": null
   },
@@ -408,10 +648,18 @@
    "ticket_url": null
   },
   {
+   "venue": "jaahalli",
+   "title": "HIFK - K Espoo Klo 18:30",
+   "date": "2027-01-13",
+   "time": "18:30",
+   "url": "https://helsinginjaahalli.fi/events/hifk-hpk-06-03-klo-1830",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-kiekko-espoo-lippuja/741943736"
+  },
+  {
    "venue": "tavastia",
    "title": "Heikki Puska - Muistokonsertti",
    "date": "2027-01-13",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-13/heikki-puska-muistokonsertti/122609/",
    "ticket_url": null
   },
@@ -422,6 +670,14 @@
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2027-01-13/joka-vtun-keskiviikko-ursula-herlin/123220/",
    "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "New Music Finland: Carma, FER, Unohtuneet runoilijat",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/new-music-finland-carma-fer-unohtuneet-runoilijat/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123335"
   },
   {
    "venue": "semifinal",
@@ -437,6 +693,22 @@
    "date": "2027-01-14",
    "time": "19:00",
    "url": "https://glivelab.fi/events/jukka-perko-jay-kortehisto-foxtet-6aa902a8b7a25a2b008f38fb/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Killing Eliza, Undying Nexus",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/killing-eliza-undying-nexus/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123342"
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Tynnyri (Levyjulkkarit) + Angry Adults + Primitive Future",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/tynnyri-levyjulkkarit-angry-adults-primitive-future/",
    "ticket_url": null
   },
   {
@@ -472,6 +744,14 @@
    "ticket_url": null
   },
   {
+   "venue": "olarinpanimo",
+   "title": "LOSSI T – PÄÄSSÄ MUURAHAISIA LIVE, LA ROCA, OIVA VEDÄTYS, PALONE, DJ LOVREC",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/lossi-t-paassa-muurahaisia-live-oiva-vedatys-palone-dj-lovrec/",
+   "ticket_url": null
+  },
+  {
    "venue": "glivelab",
    "title": "Marjo Leinonen & Bublicans (levynjulkkarit)",
    "date": "2027-01-15",
@@ -488,10 +768,34 @@
    "ticket_url": "https://biletti.fi/e/point-break-presents-1926-helsinki"
   },
   {
+   "venue": "lepakkomies",
+   "title": "Pois alta!: Kolaus + Jumalvauhti + Gag Reflex",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/pois-alta-kolaus-jumalvauhti-gag-reflex/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Remedy (SWE), Leverage, S.P.I.T.",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/remedy-swe-leverage-s-p-i-t/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/120880"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Rockdisko! DJs Mikke & Sampsa",
+   "date": "2027-01-15",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/rockdisko-djs-mikke-sampsa-2/",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Timo Kämäräinen",
    "date": "2027-01-15",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-15/timo-kamarainen/121924/",
    "ticket_url": null
   },
@@ -576,11 +880,27 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "The Coldest Chapter: Scythe Of Sorrow + Frostbite Terror + Rose Heaven",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/the-coldest-chapter-scythe-of-sorrow-frostbite-terror-rose-heaven/",
+   "ticket_url": "https://www.tiketti.fi/scythe-of-sorrow-frostbite-terror-rose-heaven-lepakkomies-lippuja/121422"
+  },
+  {
    "venue": "tavastia",
    "title": "good boys - VEACE-levyjulkkarit",
    "date": "2027-01-16",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-16/good-boys-veace-levyjulkkarit/122127/",
+   "ticket_url": null
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Öisin on kivempaa: DJs Mortti & John Curtain",
+   "date": "2027-01-16",
+   "time": "23:00",
+   "url": "https://www.rocks.fi/tapahtumat/oisin-on-kivempaa-djs-mortti-john-curtain/",
    "ticket_url": null
   },
   {
@@ -603,7 +923,7 @@
    "venue": "tavastia",
    "title": "Kruna goes Tavastia",
    "date": "2027-01-19",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-19/kruna-goes-tavastia/122518/",
    "ticket_url": null
   },
@@ -611,9 +931,17 @@
    "venue": "tavastia",
    "title": "Frank Zappa Memorial Pancake Breakfast",
    "date": "2027-01-20",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-20/frank-zappa-memorial-pancake-breakfast/121443/",
    "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "HIFK - KalPa Klo 18:30",
+   "date": "2027-01-20",
+   "time": "18:30",
+   "url": "https://helsinginjaahalli.fi/events/hifk-kalpa-10-01-klo-1830",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-kalpa-lippuja/1919716213"
   },
   {
    "venue": "semifinal",
@@ -621,6 +949,22 @@
    "date": "2027-01-20",
    "time": "19:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-20/joka-vtun-keskiviikko-andre-wickstrom/123221/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Mongrols + Silent Circle + Sunvoyeur",
+   "date": "2027-01-20",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/mongrols-silent-circle-sunvoyeur/",
+   "ticket_url": null
+  },
+  {
+   "venue": "olarinpanimo",
+   "title": "PRODJFINLAND: Illanistujaiset",
+   "date": "2027-01-20",
+   "time": "17:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/prodjfinland-illanistujaiset/",
    "ticket_url": null
   },
   {
@@ -704,6 +1048,14 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "Nordic Metal Exchange: Prestige + Sgt. Slime + Torp + Bloodblind",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
+   "ticket_url": null
+  },
+  {
    "venue": "vernissa",
    "title": "Surma",
    "date": "2027-01-22",
@@ -723,7 +1075,7 @@
    "venue": "tavastia",
    "title": "Tuomo - My Thing 20th Anniversary",
    "date": "2027-01-22",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-22/tuomo-my-thing-20th-anniversary/120768/",
    "ticket_url": null
   },
@@ -752,6 +1104,22 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "FFWD – Hardstyle Club",
+   "date": "2027-01-23",
+   "time": "00:00",
+   "url": "https://www.lepis.fi/tapahtumat/ffwd-hardstyle-club/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "HIFK - Pelicans Klo 17:00",
+   "date": "2027-01-23",
+   "time": "17:00",
+   "url": "https://helsinginjaahalli.fi/events/hifk-pelicans-klo-1700",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-pelicans-lippuja/1076749917"
+  },
+  {
    "venue": "kuudeslinja",
    "title": "LADI",
    "date": "2027-01-23",
@@ -771,7 +1139,7 @@
    "venue": "tavastia",
    "title": "Pikakassa, Kovaa Rasvaa, St. Hood",
    "date": "2027-01-23",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-23/pikakassa-kovaa-rasvaa-st-hood/121699/",
    "ticket_url": null
   },
@@ -779,7 +1147,7 @@
    "venue": "tavastia",
    "title": "Leo Jokela 100v.",
    "date": "2027-01-24",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-24/leo-jokela-100v/122979/",
    "ticket_url": null
   },
@@ -805,6 +1173,14 @@
    "date": "2027-01-28",
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2027-01-28/toukokuu-poukama/123579/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Cast to Wolves + Soul Gutter + Off the Grid + Mörv",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/cast-to-wolves-soul-gutter-off-the-grid-morv/",
    "ticket_url": null
   },
   {
@@ -867,7 +1243,7 @@
    "venue": "tavastia",
    "title": "SARA",
    "date": "2027-01-29",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-29/sara/120427/",
    "ticket_url": null
   },
@@ -888,11 +1264,27 @@
    "ticket_url": "https://www.tiketti.fi/alppimuisto-winter-edition-aaniwalli-helsinki-lippuja/122945"
   },
   {
+   "venue": "jaahalli",
+   "title": "HIFK - Jukurit Klo 16:00",
+   "date": "2027-01-30",
+   "time": "16:00",
+   "url": "https://helsinginjaahalli.fi/events/hifk-jukurit-klo-1600",
+   "ticket_url": "https://www.ticketmaster.fi/event/hifk-jukurit-lippuja/1720601012"
+  },
+  {
    "venue": "tiivistamo",
    "title": "KY-Speksi 2027: Kultavarvas ja kaksi Anttia",
    "date": "2027-01-30",
    "time": "14:00",
    "url": "https://kyspeksi.net/kultavarvas-ja-kaksi-anttia",
+   "ticket_url": null
+  },
+  {
+   "venue": "olarinpanimo",
+   "title": "Keikkamösäytys!: Airuet, Draamakuu, Lentävä Sirkkeli, Raptus",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "url": "https://olarinpanimo.fi/tapahtuma/keikkamosaytys-airuet-draamakuu-lentava-sirkkeli-raptus/",
    "ticket_url": null
   },
   {
@@ -907,7 +1299,7 @@
    "venue": "tavastia",
    "title": "Reilukerho 20-vuotisjuhlakeikka",
    "date": "2027-01-30",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-30/reilukerho-20-vuotisjuhlakeikka/122222/",
    "ticket_url": null
   },
@@ -928,10 +1320,18 @@
    "ticket_url": null
   },
   {
+   "venue": "jaahalli",
+   "title": "Bullet For My Valentine",
+   "date": "2027-02-02",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/bullet-for-my-valentine",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Young Gun Silver Fox (UK), Miller Campbell (USA)",
    "date": "2027-02-02",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-02/young-gun-silver-fox-uk-miller-campbell-usa/118688/",
    "ticket_url": null
   },
@@ -941,6 +1341,14 @@
    "date": "2027-02-03",
    "time": null,
    "url": "https://tavastiaklubi.fi/events/2027-02-03/joka-vtun-keskiviikko-jukka-lindstrom-work-in-progress/123567/",
+   "ticket_url": null
+  },
+  {
+   "venue": "semifinal",
+   "title": "30.12. Creek Road Eleven, Lena & The Slidebrothers",
+   "date": "2027-02-04",
+   "time": null,
+   "url": "https://tavastiaklubi.fi/events/2027-02-04/creek-road-eleven-lena-the-slidebrothers/123843/",
    "ticket_url": null
   },
   {
@@ -963,7 +1371,7 @@
    "venue": "tavastia",
    "title": "Crashdiet (SWE), Sister",
    "date": "2027-02-05",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-05/crashdiet-swe-sister/119073/",
    "ticket_url": null
   },
@@ -1027,7 +1435,7 @@
    "venue": "tavastia",
    "title": "jambo",
    "date": "2027-02-06",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-06/jambo/122539/",
    "ticket_url": null
   },
@@ -1035,7 +1443,7 @@
    "venue": "tavastia",
    "title": "louna0nline: starseed album tour",
    "date": "2027-02-06",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-06/louna0nline-starseed-album-tour/122189/",
    "ticket_url": null
   },
@@ -1043,7 +1451,7 @@
    "venue": "tavastia",
    "title": "louna0nline: starseed album tour (S)",
    "date": "2027-02-06",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-06/louna0nline-starseed-album-tour/122417/",
    "ticket_url": null
   },
@@ -1067,7 +1475,7 @@
    "venue": "tavastia",
    "title": "Kiitos Katri Helena",
    "date": "2027-02-10",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-10/kiitos-katri-helena/117383/",
    "ticket_url": null
   },
@@ -1088,6 +1496,14 @@
    "ticket_url": null
   },
   {
+   "venue": "semifinal",
+   "title": "30.12. The Folk Soul, Kuvat, Jack’s Basket Room",
+   "date": "2027-02-11",
+   "time": null,
+   "url": "https://tavastiaklubi.fi/events/2027-02-11/the-folk-soul-kuvat-jacks-basket-room/123838/",
+   "ticket_url": null
+  },
+  {
    "venue": "kuudeslinja",
    "title": "ALKUILLAN KONSERTTI: MORK (NO) + GLUTTONY (SE) + BLOODMOTHER",
    "date": "2027-02-11",
@@ -1101,6 +1517,14 @@
    "date": "2027-02-11",
    "time": "19:00",
    "url": "https://glivelab.fi/events/aili-ikonen-6aa9045fb7a25a2b008f6069/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "HOLLYWOOD UNDEAD",
+   "date": "2027-02-11",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/hollywood-undead",
    "ticket_url": null
   },
   {
@@ -1139,7 +1563,7 @@
    "venue": "tavastia",
    "title": "Signs of the Swarm (USA), Ten56 (Fra), Oceans Ate Alaska (UK) & Face Yourself (Fra-USA)",
    "date": "2027-02-12",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-12/signs-of-the-swarm-usa/120715/",
    "ticket_url": null
   },
@@ -1152,10 +1576,18 @@
    "ticket_url": null
   },
   {
+   "venue": "jaahalli",
+   "title": "Viralliset Vanhojen jatkot 2027 – Ensimmäistä kertaa koskaan Helsingin Jäähallilla",
+   "date": "2027-02-12",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/viralliset-vanhojenjatkot-2027-ensimmaista-kertaa-koskaan-helsingin-jaahallilla",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "CATCH YOUR BREATH (USA) - NOT BROKEN ENOUGH TOUR 2027",
    "date": "2027-02-13",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-13/catch-your-breath-usa/118623/",
    "ticket_url": null
   },
@@ -1187,7 +1619,7 @@
    "venue": "tavastia",
    "title": "Melrose Avenue (AUS)",
    "date": "2027-02-16",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-16/melrose-avenue-aus/118668/",
    "ticket_url": null
   },
@@ -1227,7 +1659,7 @@
    "venue": "tavastia",
    "title": "Ruusut",
    "date": "2027-02-18",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-18/ruusut/121292/",
    "ticket_url": null
   },
@@ -1259,7 +1691,7 @@
    "venue": "tavastia",
    "title": "Ruusut",
    "date": "2027-02-19",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-19/ruusut/121049/",
    "ticket_url": null
   },
@@ -1315,7 +1747,7 @@
    "venue": "tavastia",
    "title": "VIIVI",
    "date": "2027-02-20",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-20/viivi/118315/",
    "ticket_url": null
   },
@@ -1355,7 +1787,7 @@
    "venue": "tavastia",
    "title": "Dynazty (SWE)",
    "date": "2027-02-24",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-24/dynazty-swe/121969/",
    "ticket_url": null
   },
@@ -1395,7 +1827,7 @@
    "venue": "tavastia",
    "title": "Huora, Lähiöbotox",
    "date": "2027-02-26",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-26/huora-lahiobotox/121056/",
    "ticket_url": null
   },
@@ -1413,14 +1845,6 @@
    "date": "2027-02-26",
    "time": "20:00",
    "url": "https://glivelab.fi/events/silmien-takana-herra-ylppo-omaehtoisuus-6aa90482b7a25a2b008f62cc/",
-   "ticket_url": null
-  },
-  {
-   "venue": "semifinal",
-   "title": "15.12. MOMO (ikärajaton)",
-   "date": "2027-02-27",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-02-27/momo-ikarajaton/123470/",
    "ticket_url": null
   },
   {
@@ -1451,7 +1875,7 @@
    "venue": "tavastia",
    "title": "Huora, Lähiöbotox",
    "date": "2027-02-27",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-27/huora-lahiobotox/121492/",
    "ticket_url": null
   },
@@ -1469,6 +1893,14 @@
    "date": "2027-02-27",
    "time": "19:30",
    "url": "https://tavastiaklubi.fi/events/2027-02-27/momo/121407/",
+   "ticket_url": null
+  },
+  {
+   "venue": "semifinal",
+   "title": "MOMO (ikärajaton)",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "url": "https://tavastiaklubi.fi/events/2027-02-27/momo-ikarajaton/123470/",
    "ticket_url": null
   },
   {
@@ -1515,7 +1947,7 @@
    "venue": "tavastia",
    "title": "Sunnan (SWE)",
    "date": "2027-03-03",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-03/sunnan-swe/121312/",
    "ticket_url": null
   },
@@ -1539,7 +1971,7 @@
    "venue": "tavastia",
    "title": "Vesala",
    "date": "2027-03-04",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-04/vesala/122708/",
    "ticket_url": null
   },
@@ -1571,7 +2003,7 @@
    "venue": "tavastia",
    "title": "Vesala",
    "date": "2027-03-05",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-05/vesala/122361/",
    "ticket_url": null
   },
@@ -1587,7 +2019,7 @@
    "venue": "tavastia",
    "title": "Vesterinen Yhtyeineen: Paluu Tavastialle",
    "date": "2027-03-06",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-06/vesterinen-yhtyeineen-paluu-tavastialle/121808/",
    "ticket_url": null
   },
@@ -1603,7 +2035,7 @@
    "venue": "tavastia",
    "title": "Vesterinen Yhtyeineen: Paluu Tavastialle",
    "date": "2027-03-07",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-07/vesterinen-yhtyeineen-paluu-tavastialle/121810/",
    "ticket_url": null
   },
@@ -1611,7 +2043,7 @@
    "venue": "tavastia",
    "title": "D'espairsRay (JPN)",
    "date": "2027-03-08",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-08/despairsray-jpn/119573/",
    "ticket_url": null
   },
@@ -1619,7 +2051,7 @@
    "venue": "tavastia",
    "title": "JIPPU",
    "date": "2027-03-11",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-11/jippu/121500/",
    "ticket_url": null
   },
@@ -1651,7 +2083,7 @@
    "venue": "tavastia",
    "title": "Markus Krunegård (SWE)",
    "date": "2027-03-12",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-12/markus-krunegard-swe/122489/",
    "ticket_url": null
   },
@@ -1675,7 +2107,7 @@
    "venue": "tavastia",
    "title": "Portion Boys",
    "date": "2027-03-13",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-13/portion-boys/123285/",
    "ticket_url": null
   },
@@ -1691,7 +2123,7 @@
    "venue": "tavastia",
    "title": "Lars Winnerbäck (SWE)",
    "date": "2027-03-14",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-14/lars-winnerback-swe/121543/",
    "ticket_url": null
   },
@@ -1699,7 +2131,7 @@
    "venue": "tavastia",
    "title": "Lars Winnerbäck (SWE)",
    "date": "2027-03-15",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-15/lars-winnerback-swe/121542/",
    "ticket_url": null
   },
@@ -1771,7 +2203,7 @@
    "venue": "tavastia",
    "title": "Pariisin Kevät",
    "date": "2027-03-19",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-19/pariisin-kevat/122988/",
    "ticket_url": null
   },
@@ -1795,7 +2227,7 @@
    "venue": "tavastia",
    "title": "Dina Ögon (SWE)",
    "date": "2027-03-20",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-20/dina-ogon-swe/119960/",
    "ticket_url": null
   },
@@ -1819,7 +2251,7 @@
    "venue": "tavastia",
    "title": "Bloodred Hourglass, Brymir, Pridian (EST)",
    "date": "2027-03-21",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-21/bloodred-hourglass-brymir-pridian-est/122286/",
    "ticket_url": null
   },
@@ -1883,7 +2315,7 @@
    "venue": "tavastia",
    "title": "Pesso (Levyjulkkarit)",
    "date": "2027-03-25",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-25/pesso-levyjulkkarit/121028/",
    "ticket_url": null
   },
@@ -1899,7 +2331,7 @@
    "venue": "tavastia",
    "title": "Mouhous",
    "date": "2027-03-26",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-26/mouhous/122186/",
    "ticket_url": null
   },
@@ -1907,7 +2339,7 @@
    "venue": "tavastia",
    "title": "Mouhous (klo 23:30)",
    "date": "2027-03-26",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-26/mouhous/122533/",
    "ticket_url": null
   },
@@ -1915,7 +2347,7 @@
    "venue": "tavastia",
    "title": "Häiriköt Allstars plays Ramones, Braineaters plays Misfits",
    "date": "2027-03-27",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-03-27/hairikot-allstars-plays-ramones-braineaters-plays-misfits/123213/",
    "ticket_url": null
   },
@@ -1947,7 +2379,7 @@
    "venue": "tavastia",
    "title": "J. Karjalainen",
    "date": "2027-04-01",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-01/j-karjalainen/122088/",
    "ticket_url": null
   },
@@ -1971,7 +2403,7 @@
    "venue": "tavastia",
    "title": "J. Karjalainen",
    "date": "2027-04-02",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-02/j-karjalainen/122089/",
    "ticket_url": null
   },
@@ -2021,6 +2453,14 @@
    "date": "2027-04-03",
    "time": "17:00",
    "url": "https://www.tiketti.fi/neov-new-tigers-tiivistamo-helsinki-lippuja/123046",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "PEHMOAINO",
+   "date": "2027-04-03",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/pehmoaino",
    "ticket_url": null
   },
   {
@@ -2083,8 +2523,16 @@
    "venue": "tavastia",
    "title": "Ursus Factory 555",
    "date": "2027-04-09",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-09/ursus-factory-555/123156/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "ARES - TRILOGIA",
+   "date": "2027-04-10",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/ares",
    "ticket_url": null
   },
   {
@@ -2107,7 +2555,7 @@
    "venue": "tavastia",
    "title": "Mariska",
    "date": "2027-04-10",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-10/mariska/122476/",
    "ticket_url": null
   },
@@ -2136,6 +2584,14 @@
    "ticket_url": null
   },
   {
+   "venue": "jaahalli",
+   "title": "Mastodon",
+   "date": "2027-04-16",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/mastodon",
+   "ticket_url": "https://www.ticketmaster.fi/event/mastodon--the-poisonous-weapons-tour-lippuja/1027388145"
+  },
+  {
    "venue": "glivelab",
    "title": "Silmien Takana: Lyyti – Runous",
    "date": "2027-04-16",
@@ -2155,7 +2611,7 @@
    "venue": "tavastia",
    "title": "DJ Ibusal - Kaikki koirat pääsee taivaaseen -levyjulkkarit",
    "date": "2027-04-17",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-17/dj-ibusal/122391/",
    "ticket_url": null
   },
@@ -2187,7 +2643,7 @@
    "venue": "tavastia",
    "title": "Honey B & T-Bones (Levyjulkkarit)",
    "date": "2027-04-20",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-20/honey-b-t-bones-levyjulkkarit/123236/",
    "ticket_url": null
   },
@@ -2227,7 +2683,7 @@
    "venue": "tavastia",
    "title": "Ellinoora: Kotiinpaluu",
    "date": "2027-04-23",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-23/ellinoora-kotiinpaluu/122701/",
    "ticket_url": null
   },
@@ -2259,7 +2715,7 @@
    "venue": "tavastia",
    "title": "Nelli Matula",
    "date": "2027-04-24",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-04-24/nelli-matula/122192/",
    "ticket_url": null
   },
@@ -2315,7 +2771,7 @@
    "venue": "tavastia",
    "title": "EINI 50V JUHLAKEIKKA",
    "date": "2027-05-01",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-01/eini-50v-juhlakeikka/123509/",
    "ticket_url": null
   },
@@ -2347,7 +2803,7 @@
    "venue": "tavastia",
    "title": "Thurston Moore Group (US/UK)",
    "date": "2027-05-06",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-06/thurston-moore-group-usuk/122618/",
    "ticket_url": null
   },
@@ -2355,7 +2811,7 @@
    "venue": "tavastia",
    "title": "KUUMAA",
    "date": "2027-05-07",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-07/kuumaa/122963/",
    "ticket_url": null
   },
@@ -2387,7 +2843,7 @@
    "venue": "tavastia",
    "title": "KUUMAA",
    "date": "2027-05-08",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-08/kuumaa/122966/",
    "ticket_url": null
   },
@@ -2398,6 +2854,14 @@
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-05-08-vesta",
    "ticket_url": "https://www.tiketti.fi/vesta-aaniwalli-helsinki-lippuja/122713"
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Gabriel Iglesias - 1976 Tour",
+   "date": "2027-05-09",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/gabriel-iglesias-1976-tour",
+   "ticket_url": "https://www.ticketmaster.fi/event/202011591"
   },
   {
    "venue": "savoy",
@@ -2419,7 +2883,7 @@
    "venue": "tavastia",
    "title": "SKOR & Marko Hietala: Music of King Crimson",
    "date": "2027-05-12",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-12/skor-marko-hietala-music-of-king-crimson/122794/",
    "ticket_url": null
   },
@@ -2435,7 +2899,7 @@
    "venue": "tavastia",
    "title": "Helsinki Music Week: Rooster (SE), Bronze",
    "date": "2027-05-13",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-13/helsinki-music-week-rooster-se-bronze/123217/",
    "ticket_url": null
   },
@@ -2467,7 +2931,7 @@
    "venue": "tavastia",
    "title": "costee",
    "date": "2027-05-15",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-15/costee/123254/",
    "ticket_url": null
   },
@@ -2475,7 +2939,7 @@
    "venue": "tavastia",
    "title": "SUNN O))) - 'Amplify Life' 2027 Tour",
    "date": "2027-05-17",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-17/sunn-o/123031/",
    "ticket_url": null
   },
@@ -2531,7 +2995,7 @@
    "venue": "tavastia",
    "title": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
    "date": "2027-05-29",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-05-29/scar-symmetry-swe-rise-to-fall-es-meret/121326/",
    "ticket_url": null
   },
@@ -2555,9 +3019,17 @@
    "venue": "tavastia",
    "title": "Wolf Parade (CAN)",
    "date": "2027-06-12",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-06-12/wolf-parade-can/122299/",
    "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Jeff Dunham",
+   "date": "2027-06-18",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/jeff-dunham",
+   "ticket_url": "https://www.ticketmaster.fi/event/jeff-dunham-inappropriate-contact-lippuja/1333147329 "
   },
   {
    "venue": "tavastia",
@@ -2571,7 +3043,7 @@
    "venue": "tavastia",
    "title": "Maija Vilkkumaa - Pitkä Ihana Leikki 28 vuotta",
    "date": "2027-08-23",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-08-23/maija-vilkkumaa-pitka-ihana-leikki-28-vuotta/117359/",
    "ticket_url": null
   },
@@ -2579,15 +3051,23 @@
    "venue": "tavastia",
    "title": "Maija Vilkkumaa - Pitkä Ihana Leikki 28 vuotta",
    "date": "2027-08-24",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-08-24/maija-vilkkumaa-pitka-ihana-leikki-28-vuotta/117360/",
    "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Meshuggah",
+   "date": "2027-08-25",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/meshuggah",
+   "ticket_url": "https://www.ticketmaster.fi/event/meshuggah-the-forty-year-anomaly-w-cult-of-luna-vildhjarta-lippuja/1722152315"
   },
   {
    "venue": "tavastia",
    "title": "The Chats (AU)",
    "date": "2027-09-09",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-09-09/the-chats-au/121811/",
    "ticket_url": null
   },
@@ -2603,7 +3083,7 @@
    "venue": "tavastia",
    "title": "REAPER FEST 2027",
    "date": "2027-09-17",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
    "ticket_url": null
   },
@@ -2619,7 +3099,7 @@
    "venue": "tavastia",
    "title": "Leo Middea (BRA)",
    "date": "2027-09-26",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-09-26/leo-middea-bra/123244/",
    "ticket_url": null
   },
@@ -2627,16 +3107,32 @@
    "venue": "tavastia",
    "title": "The Mission (UK)",
    "date": "2027-10-02",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-10-02/the-mission-uk/120433/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Till Lindemann",
+   "date": "2027-10-04",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/till-lindemann",
    "ticket_url": null
   },
   {
    "venue": "tavastia",
    "title": "Pohjola Heavy Jazz Group",
    "date": "2027-10-23",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-10-23/pohjola-heavy-jazz-group/122117/",
+   "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Stuntshow HELLsinki 2027",
+   "date": "2027-10-23",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/stuntshow-hellsinki-2027",
    "ticket_url": null
   },
   {
@@ -2659,7 +3155,7 @@
    "venue": "tavastia",
    "title": "Henge (UK)",
    "date": "2027-11-15",
-   "time": "20:30",
+   "time": "21:30",
    "url": "https://tavastiaklubi.fi/events/2027-11-15/henge-uk/122018/",
    "ticket_url": null
   },
@@ -2670,6 +3166,14 @@
    "time": "17:00",
    "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/E249E1321EA05B935946AC54746CE0DE/Eini_Mun_vuodet_50v-juhlakonsertti",
    "ticket_url": null
+  },
+  {
+   "venue": "jaahalli",
+   "title": "Powerwolf",
+   "date": "2027-12-16",
+   "time": null,
+   "url": "https://helsinginjaahalli.fi/events/powerwolf-2",
+   "ticket_url": "https://www.ticketmaster.fi/event/powerwolf-moral--madness-world-tour-lippuja/1740394167"
   }
  ]
 }
