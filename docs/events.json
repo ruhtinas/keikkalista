@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:57:33+03:00",
+ "updated": "2027-01-01T15:12:29+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -10,7 +10,7 @@
   "savoy": {
    "name": "Savoy-teatteri",
    "url": "https://www.savoyteatteri.fi/fi/tapahtumat/tapahtumahaku",
-   "count": 66,
+   "count": 65,
    "status": "ok"
   },
   "kuudeslinja": {
@@ -34,7 +34,7 @@
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 84,
+   "count": 83,
    "status": "ok"
   },
   "semifinal": {
@@ -82,7 +82,7 @@
   "olarinpanimo": {
    "name": "Olarin Panimo Helsinki",
    "url": "https://olarinpanimo.fi/tapahtumat/",
-   "count": 8,
+   "count": 7,
    "status": "ok"
   },
   "allas": {
@@ -100,7 +100,7 @@
   "musiikkitalo": {
    "name": "Musiikkitalo",
    "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat",
-   "count": 3,
+   "count": 2,
    "status": "ok"
   },
   "vernissa": {
@@ -111,110 +111,6 @@
   }
  },
  "events": [
-  {
-   "venue": "kuudeslinja",
-   "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE ITâS Y2K UUSIVUOSI!",
-   "date": "2026-12-31",
-   "time": "22:30",
-   "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
-   "ticket_url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k"
-  },
-  {
-   "venue": "aaniwalli",
-   "title": "Club Zero NYE",
-   "date": "2026-12-31",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-31-club_zero_nye",
-   "ticket_url": "https://www.eventu.al/en/event/11105/finland/helsinki/club-zero-nye"
-  },
-  {
-   "venue": "tavastia",
-   "title": "Erika Vikman",
-   "date": "2026-12-31",
-   "time": "21:30",
-   "url": "https://tavastiaklubi.fi/events/2026-12-31/erika-vikman/120581/",
-   "ticket_url": null
-  },
-  {
-   "venue": "lepakkomies",
-   "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "HeBo | Uudenvuoden juhlakonsertti",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/hebo-uudenvuoden-juhlakonsertti-31-12-2026",
-   "ticket_url": "https://liput.musiikkitalo.fi/fi/buyingflow/tickets/16128/23523/"
-  },
-  {
-   "venue": "barloose",
-   "title": "Lovers Left Alive w/ The Chiefs, The Switchblades",
-   "date": "2026-12-31",
-   "time": "20:30",
-   "url": "https://barloose.com/live/lovers-left-alive-w-the-chiefs-the-switchblades/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "New Year Super Banger Disco! DJ John Curtain & friends",
-   "date": "2026-12-31",
-   "time": "23:45",
-   "url": "https://www.rocks.fi/tapahtumat/new-year-super-banger-disco-dj-john-curtain-friends/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "New Year’s Eve with Shiraz Lane & special guest Kormus",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "url": "https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/",
-   "ticket_url": "https://www.tiketti.fi/tapahtuma/121098"
-  },
-  {
-   "venue": "lepakkomies",
-   "title": "QUEER YEAR’S DISCO",
-   "date": "2026-12-31",
-   "time": "23:30",
-   "url": "https://www.lepis.fi/tapahtumat/queer-years-disco/",
-   "ticket_url": null
-  },
-  {
-   "venue": "savoy",
-   "title": "Savoyn uusivuosi: Vilma Jää",
-   "date": "2026-12-31",
-   "time": "17:00",
-   "url": "http://www.savoyteatteri.fi/fi/tapahtumat/event/DFA2795E41D4C83CB92185E1E5FAFC67/Savoyn_uusivuosi_Vilma_Jaa",
-   "ticket_url": null
-  },
-  {
-   "venue": "olarinpanimo",
-   "title": "UUSI VUOSI!",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "url": "https://olarinpanimo.fi/tapahtuma/uusi-vuosi/",
-   "ticket_url": null
-  },
-  {
-   "venue": "barloose",
-   "title": "UV-AATON BILEET w/ DJ Anaheim",
-   "date": "2026-12-31",
-   "time": "23:45",
-   "url": "https://barloose.com/live/uv-aaton-bileet-w-dj-rando-calcutta/",
-   "ticket_url": null
-  },
-  {
-   "venue": "musiikkitalo",
-   "title": "Vuodenvaihteen aulatanssit",
-   "date": "2026-12-31",
-   "time": "15:00",
-   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/vuodenvaihteen-aulatanssit-31-12-2026",
-   "ticket_url": null
-  },
   {
    "venue": "lepakkomies",
    "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
@@ -992,6 +888,14 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Wolfram, Pretty",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "url": "https://www.rocks.fi/tapahtumat/wolfram-pretty/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/122394"
+  },
+  {
    "venue": "kuudeslinja",
    "title": "HERO DISHONEST + YDINPERHE + PUNIO + POISON CHURCH",
    "date": "2027-01-21",
@@ -1000,11 +904,27 @@
    "ticket_url": "https://www.tiketti.fi/hero-dishonest-ydinperhe-punio-poison-church-kuudes-linja-lippuja/123460"
   },
   {
+   "venue": "ontherocks",
+   "title": "Helsinki Magic Show, vol. 21: Radek Hoffman (POL), Kim Wist, Jonne Wiik, Marko Poskiparta, Håkan Berg (SWE)",
+   "date": "2027-01-21",
+   "time": "18:00",
+   "url": "https://www.rocks.fi/tapahtumat/helsinki-magic-show-vol-21-radek-hoffman-pol-kim-wist-jonne-wiik-marko-poskiparta-hakan-berg-swe/",
+   "ticket_url": "https://www.tiketti.fi/helsinki-magic-show-on-the-rocks-helsinki-lippuja/123308"
+  },
+  {
    "venue": "semifinal",
    "title": "Jasmin Ola, Helsinki Panic, Toinen Minä",
    "date": "2027-01-21",
    "time": "20:30",
    "url": "https://tavastiaklubi.fi/events/2027-01-21/jasmin-ola-helsinki-panic-toinen-mina/123269/",
+   "ticket_url": null
+  },
+  {
+   "venue": "lepakkomies",
+   "title": "Laua Rip + saint seer (EP release) + Outo Sisar",
+   "date": "2027-01-21",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/laua-rip-saint-seer-ep-release-outo-sisar/",
    "ticket_url": null
   },
   {
@@ -1072,6 +992,14 @@
    "ticket_url": null
   },
   {
+   "venue": "lepakkomies",
+   "title": "Nordic Metal Exchange: Prestige + Sgt. Slime + Torp + Bloodblind",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "url": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
+   "ticket_url": null
+  },
+  {
    "venue": "vernissa",
    "title": "Surma",
    "date": "2027-01-22",
@@ -1136,6 +1064,14 @@
    "ticket_url": "https://www.ticketmaster.fi/event/hifk-pelicans-lippuja/1076749917"
   },
   {
+   "venue": "barloose",
+   "title": "Heikki Kuula, Kraiden",
+   "date": "2027-01-23",
+   "time": "20:30",
+   "url": "https://barloose.com/live/heikki-kuula-kraiden/",
+   "ticket_url": null
+  },
+  {
    "venue": "kuudeslinja",
    "title": "LADI",
    "date": "2027-01-23",
@@ -1184,14 +1120,6 @@
    "ticket_url": null
   },
   {
-   "venue": "semifinal",
-   "title": "17.12. Toukokuu, Poukama",
-   "date": "2027-01-28",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-28/toukokuu-poukama/123579/",
-   "ticket_url": null
-  },
-  {
    "venue": "tiivistamo",
    "title": "KY-Speksi 2027: Kultavarvas ja kaksi Anttia",
    "date": "2027-01-28",
@@ -1208,12 +1136,28 @@
    "ticket_url": null
   },
   {
+   "venue": "semifinal",
+   "title": "Toukokuu, Poukama",
+   "date": "2027-01-28",
+   "time": "20:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-28/toukokuu-poukama/123579/",
+   "ticket_url": null
+  },
+  {
    "venue": "kuudeslinja",
    "title": "ALKUILLAN KONSERTTI: SARA PARKMAN (SE)",
    "date": "2027-01-29",
    "time": "19:00",
    "url": "https://www.tiketti.fi/sara-parkman-swe-kuudes-linja-helsinki-lippuja/121187",
    "ticket_url": "https://www.tiketti.fi/sara-parkman-swe-kuudes-linja-helsinki-lippuja/121187"
+  },
+  {
+   "venue": "barloose",
+   "title": "Evil Eye Gathering Day 1: Radien, Sumea, Nazar Eye + Lieju (yläkerta)",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "url": "https://barloose.com/live/evil-eye-gathering-day-1-radien-sumea-nazar-eye-lieju-ylakerta/",
+   "ticket_url": null
   },
   {
    "venue": "glivelab",
@@ -3136,6 +3080,14 @@
    "ticket_url": null
   },
   {
+   "venue": "musiikkitalo",
+   "title": "Sulasolin yhteislaulut",
+   "date": "2027-10-11",
+   "time": "18:00",
+   "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/sulasolin-yhteislaulut-11-10-2027-2",
+   "ticket_url": null
+  },
+  {
    "venue": "tavastia",
    "title": "Pohjola Heavy Jazz Group",
    "date": "2027-10-23",
@@ -3190,6 +3142,22 @@
    "time": null,
    "url": "https://helsinginjaahalli.fi/events/powerwolf-2",
    "ticket_url": "https://www.ticketmaster.fi/event/powerwolf-moral--madness-world-tour-lippuja/1740394167"
+  },
+  {
+   "venue": "kuudeslinja",
+   "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE ITâS Y2K UUSIVUOSI!",
+   "date": "2027-12-31",
+   "time": "22:30",
+   "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
+   "ticket_url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k"
+  },
+  {
+   "venue": "aaniwalli",
+   "title": "Club Zero NYE",
+   "date": "2027-12-31",
+   "time": null,
+   "url": "https://www.aaniwalli.fi/events/2026-12-31-club_zero_nye",
+   "ticket_url": "https://www.eventu.al/en/event/11105/finland/helsinki/club-zero-nye"
   }
  ]
 }
