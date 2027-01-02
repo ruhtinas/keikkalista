@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:12:29+03:00",
+ "updated": "2027-01-02T14:06:48+03:00",
  "venues": {
   "kulttuuritalo": {
    "name": "Kulttuuritalo",
@@ -16,13 +16,13 @@
   "kuudeslinja": {
    "name": "Kuudes Linja",
    "url": "https://kuudeslinja.com/",
-   "count": 25,
+   "count": 24,
    "status": "ok"
   },
   "aaniwalli": {
    "name": "Ääniwalli",
    "url": "https://www.aaniwalli.fi/",
-   "count": 30,
+   "count": 29,
    "status": "ok"
   },
   "glivelab": {
@@ -34,7 +34,7 @@
   "tavastia": {
    "name": "Tavastia",
    "url": "https://tavastiaklubi.fi/",
-   "count": 83,
+   "count": 82,
    "status": "ok"
   },
   "semifinal": {
@@ -117,38 +117,6 @@
    "date": "2027-01-01",
    "time": "20:00",
    "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "Club Anvil – New Year’s Day Edition",
-   "date": "2027-01-01",
-   "time": "23:00",
-   "url": "https://www.rocks.fi/tapahtumat/club-anvil-new-years-day-edition/",
-   "ticket_url": null
-  },
-  {
-   "venue": "tavastia",
-   "title": "Hola Ghost (DK), Black Magic Six, Hauntees",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "url": "https://tavastiaklubi.fi/events/2027-01-01/hola-ghost-dk-black-magic-six-hauntees/121816/",
-   "ticket_url": null
-  },
-  {
-   "venue": "ontherocks",
-   "title": "Krypta, Hauta Wizard",
-   "date": "2027-01-01",
-   "time": "20:00",
-   "url": "https://www.rocks.fi/tapahtumat/krypta-hauta-wizard/",
-   "ticket_url": "https://www.tiketti.fi/tapahtuma/122796"
-  },
-  {
-   "venue": "barloose",
-   "title": "New Year, Same Rock: Stråle, Domination Black, Rylos",
-   "date": "2027-01-01",
-   "time": "20:30",
-   "url": "https://barloose.com/live/new-year-same-rock-strale-domination-black-rylos/",
    "ticket_url": null
   },
   {
@@ -576,14 +544,6 @@
    "ticket_url": "https://www.tiketti.fi/tapahtuma/123335"
   },
   {
-   "venue": "semifinal",
-   "title": "18.12. Pink Chameleons, Juovat, BUS 63",
-   "date": "2027-01-14",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-01-14/pink-chameleons-juovat-bus-63/123563/",
-   "ticket_url": null
-  },
-  {
    "venue": "glivelab",
    "title": "Jukka Perko & Jay Kortehisto: Foxtet",
    "date": "2027-01-14",
@@ -598,6 +558,14 @@
    "time": "19:00",
    "url": "https://www.rocks.fi/tapahtumat/killing-eliza-undying-nexus/",
    "ticket_url": "https://www.tiketti.fi/tapahtuma/123342"
+  },
+  {
+   "venue": "semifinal",
+   "title": "Pink Chameleons, Juovat, BUS 63",
+   "date": "2027-01-14",
+   "time": "20:30",
+   "url": "https://tavastiaklubi.fi/events/2027-01-14/pink-chameleons-juovat-bus-63/123563/",
+   "ticket_url": null
   },
   {
    "venue": "lepakkomies",
@@ -968,12 +936,28 @@
    "ticket_url": null
   },
   {
+   "venue": "ontherocks",
+   "title": "Blame Me! (levyjulkkarit), Stråle, Balboa Son",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "url": "https://www.rocks.fi/tapahtumat/blame-me-levyjulkkarit-strale-balboa-son/",
+   "ticket_url": "https://www.tiketti.fi/tapahtuma/123012"
+  },
+  {
    "venue": "aaniwalli",
    "title": "Edu Kehäkettunen & Kikkelijazzklubi, Trio Telenovela",
    "date": "2027-01-22",
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-01-22-edu_kehkettunen__kikkelijazzklubi_trio_telenovela",
    "ticket_url": "https://www.tiketti.fi/edu-kehakettunen-kikkelijazzklubi-aaniwalli-helsinki-lippuja/123565"
+  },
+  {
+   "venue": "ontherocks",
+   "title": "Hardcore/Emo Club by DJ Larsen1c",
+   "date": "2027-01-22",
+   "time": "23:30",
+   "url": "https://www.rocks.fi/tapahtumat/hardcore-emo-club-by-dj-larsen1c/",
+   "ticket_url": null
   },
   {
    "venue": "tiivistamo",
@@ -1214,6 +1198,14 @@
    "time": null,
    "url": "https://www.aaniwalli.fi/events/2027-01-30-alppimuisto_winter_edition",
    "ticket_url": "https://www.tiketti.fi/alppimuisto-winter-edition-aaniwalli-helsinki-lippuja/122945"
+  },
+  {
+   "venue": "barloose",
+   "title": "Evil Eye Gathering Day 2: Kaiser, Krononaut, Orbiter + Nobody (yläkerta)",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "url": "https://barloose.com/live/evil-eye-gathering-day-2-keiser-krononaut-orbiter-nobody-ylakerta/",
+   "ticket_url": null
   },
   {
    "venue": "jaahalli",
@@ -2440,19 +2432,19 @@
    "ticket_url": null
   },
   {
-   "venue": "tavastia",
-   "title": "18.12. The Daltones",
-   "date": "2027-04-07",
-   "time": null,
-   "url": "https://tavastiaklubi.fi/events/2027-04-07/the-daltones/123561/",
-   "ticket_url": null
-  },
-  {
    "venue": "glivelab",
    "title": "Charlie Hunter & Ella Feingold (US)",
    "date": "2027-04-07",
    "time": "19:00",
    "url": "https://glivelab.fi/events/charlie-hunter-ella-feingold-us-6ac3993ff64d5bd670d69c5a/",
+   "ticket_url": null
+  },
+  {
+   "venue": "tavastia",
+   "title": "The Daltones",
+   "date": "2027-04-07",
+   "time": "21:30",
+   "url": "https://tavastiaklubi.fi/events/2027-04-07/the-daltones/123561/",
    "ticket_url": null
   },
   {
@@ -3142,22 +3134,6 @@
    "time": null,
    "url": "https://helsinginjaahalli.fi/events/powerwolf-2",
    "ticket_url": "https://www.ticketmaster.fi/event/powerwolf-moral--madness-world-tour-lippuja/1740394167"
-  },
-  {
-   "venue": "kuudeslinja",
-   "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE ITâS Y2K UUSIVUOSI!",
-   "date": "2027-12-31",
-   "time": "22:30",
-   "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
-   "ticket_url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k"
-  },
-  {
-   "venue": "aaniwalli",
-   "title": "Club Zero NYE",
-   "date": "2027-12-31",
-   "time": null,
-   "url": "https://www.aaniwalli.fi/events/2026-12-31-club_zero_nye",
-   "ticket_url": "https://www.eventu.al/en/event/11105/finland/helsinki/club-zero-nye"
   }
  ]
 }
